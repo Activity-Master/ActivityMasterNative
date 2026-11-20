@@ -1,0 +1,3811 @@
+{
+  "reflection": [
+    {
+      "type": "com.fasterxml.jackson.databind.ObjectMapper"
+    },
+    {
+      "type": "com.fasterxml.jackson.dataformat.xml.XmlMapper"
+    },
+    {
+      "type": "com.sun.crypto.provider.HmacCore$HmacSHA256",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.PBKDF2Core$HmacSHA1",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.PBKDF2Core$HmacSHA224",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.PBKDF2Core$HmacSHA256",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.PBKDF2Core$HmacSHA384",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.PBKDF2Core$HmacSHA512",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.xml.internal.stream.events.XMLEventFactoryImpl",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "io.netty.buffer.AbstractByteBufAllocator"
+    },
+    {
+      "type": "io.netty.buffer.AdaptivePoolingAllocator$Magazine"
+    },
+    {
+      "type": "io.netty.buffer.AdaptivePoolingAllocator$SizeClassedChunk"
+    },
+    {
+      "type": "io.netty.channel.AbstractChannelHandlerContext"
+    },
+    {
+      "type": "io.netty.channel.ChannelOutboundBuffer"
+    },
+    {
+      "type": "io.netty.channel.DefaultChannelConfig"
+    },
+    {
+      "type": "io.netty.channel.DefaultChannelPipeline"
+    },
+    {
+      "type": "io.netty.channel.DefaultChannelPipeline$HeadContext"
+    },
+    {
+      "type": "io.netty.channel.DefaultChannelPipeline$TailContext"
+    },
+    {
+      "type": "io.netty.handler.codec.dns.DatagramDnsQueryEncoder"
+    },
+    {
+      "type": "io.netty.resolver.dns.Cache$Entries"
+    },
+    {
+      "type": "io.netty.resolver.dns.DnsNameResolver$2"
+    },
+    {
+      "type": "io.netty.resolver.dns.DnsNameResolver$3"
+    },
+    {
+      "type": "io.netty.resolver.dns.DnsNameResolver$DnsResponseHandler"
+    },
+    {
+      "type": "io.netty.util.DefaultAttributeMap"
+    },
+    {
+      "type": "io.netty.util.DefaultAttributeMap$DefaultAttribute"
+    },
+    {
+      "type": "io.netty.util.Recycler$DefaultHandle"
+    },
+    {
+      "type": "io.netty.util.ReferenceCountUtil"
+    },
+    {
+      "type": "io.netty.util.concurrent.ConcurrentSkipListIntObjMultimap"
+    },
+    {
+      "type": "io.netty.util.concurrent.ConcurrentSkipListIntObjMultimap$Index"
+    },
+    {
+      "type": "io.netty.util.concurrent.ConcurrentSkipListIntObjMultimap$Node"
+    },
+    {
+      "type": "io.netty.util.concurrent.DefaultPromise"
+    },
+    {
+      "type": "io.netty.util.concurrent.MpscIntQueue$MpscAtomicIntegerArrayQueue"
+    },
+    {
+      "type": "io.netty.util.concurrent.SingleThreadEventExecutor"
+    },
+    {
+      "type": "io.netty.util.internal.CleanerJava25$CleanableDirectBufferImpl",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.AutoCloseable",
+            "java.nio.ByteBuffer",
+            "long"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "io.netty.util.internal.shaded.org.jctools.queues.varhandle.BaseMpscLinkedVarHandleArrayQueueColdProducerFields",
+      "fields": [
+        {
+          "name": "producerLimit"
+        }
+      ]
+    },
+    {
+      "type": "io.netty.util.internal.shaded.org.jctools.queues.varhandle.BaseMpscLinkedVarHandleArrayQueueConsumerFields",
+      "fields": [
+        {
+          "name": "consumerIndex"
+        }
+      ]
+    },
+    {
+      "type": "io.netty.util.internal.shaded.org.jctools.queues.varhandle.BaseMpscLinkedVarHandleArrayQueueProducerFields",
+      "fields": [
+        {
+          "name": "producerIndex"
+        }
+      ]
+    },
+    {
+      "type": "io.netty.util.internal.shaded.org.jctools.queues.varhandle.MpmcVarHandleArrayQueueConsumerIndexField",
+      "fields": [
+        {
+          "name": "consumerIndex"
+        }
+      ]
+    },
+    {
+      "type": "io.netty.util.internal.shaded.org.jctools.queues.varhandle.MpmcVarHandleArrayQueueProducerIndexField",
+      "fields": [
+        {
+          "name": "producerIndex"
+        }
+      ]
+    },
+    {
+      "type": "io.smallrye.mutiny.helpers.UniCallbackSubscriber"
+    },
+    {
+      "type": "io.smallrye.mutiny.operators.uni.UniOnCancellationCall$UniOnCancellationCallProcessor"
+    },
+    {
+      "type": "io.smallrye.mutiny.operators.uni.UniOperatorProcessor"
+    },
+    {
+      "type": "io.vertx.core.eventbus.impl.EventBusImpl"
+    },
+    {
+      "type": "io.vertx.core.impl.VertxImpl$InternalTimerHandler",
+      "fields": [
+        {
+          "name": "disposed"
+        }
+      ]
+    },
+    {
+      "type": "io.vertx.core.internal.concurrent.InboundMessageQueue"
+    },
+    {
+      "type": "io.vertx.core.logging.Log4j2LogDelegateFactory",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "io.vertx.core.logging.SLF4JLogDelegateFactory"
+    },
+    {
+      "type": "io.vertx.core.net.impl.VertxHandler"
+    },
+    {
+      "type": "io.vertx.core.net.impl.tcp.ChannelProvider$2"
+    },
+    {
+      "type": "io.vertx.core.streams.impl.MessagePassingQueue$MpSc"
+    },
+    {
+      "type": "io.vertx.pgclient.impl.codec.PgCodec"
+    },
+    {
+      "type": "io.vertx.pgclient.spi.PgDriver"
+    },
+    {
+      "type": "io.vertx.sqlclient.impl.TransactionPropagationLocal"
+    },
+    {
+      "type": "jakarta.enterprise.inject.spi.BeanManager"
+    },
+    {
+      "type": "jakarta.persistence.Access"
+    },
+    {
+      "type": "jakarta.persistence.AssociationOverride"
+    },
+    {
+      "type": "jakarta.persistence.AssociationOverride[]"
+    },
+    {
+      "type": "jakarta.persistence.AssociationOverrides"
+    },
+    {
+      "type": "jakarta.persistence.AttributeOverride"
+    },
+    {
+      "type": "jakarta.persistence.AttributeOverride[]"
+    },
+    {
+      "type": "jakarta.persistence.AttributeOverrides"
+    },
+    {
+      "type": "jakarta.persistence.Basic"
+    },
+    {
+      "type": "jakarta.persistence.Cacheable"
+    },
+    {
+      "type": "jakarta.persistence.CascadeType[]"
+    },
+    {
+      "type": "jakarta.persistence.CheckConstraint"
+    },
+    {
+      "type": "jakarta.persistence.CheckConstraint[]"
+    },
+    {
+      "type": "jakarta.persistence.CollectionTable"
+    },
+    {
+      "type": "jakarta.persistence.Column"
+    },
+    {
+      "type": "jakarta.persistence.ColumnResult"
+    },
+    {
+      "type": "jakarta.persistence.ColumnResult[]"
+    },
+    {
+      "type": "jakarta.persistence.ConstructorResult"
+    },
+    {
+      "type": "jakarta.persistence.ConstructorResult[]"
+    },
+    {
+      "type": "jakarta.persistence.Convert"
+    },
+    {
+      "type": "jakarta.persistence.Convert[]"
+    },
+    {
+      "type": "jakarta.persistence.Converter"
+    },
+    {
+      "type": "jakarta.persistence.Converts"
+    },
+    {
+      "type": "jakarta.persistence.DiscriminatorColumn"
+    },
+    {
+      "type": "jakarta.persistence.DiscriminatorValue"
+    },
+    {
+      "type": "jakarta.persistence.ElementCollection"
+    },
+    {
+      "type": "jakarta.persistence.Embeddable"
+    },
+    {
+      "type": "jakarta.persistence.Embedded"
+    },
+    {
+      "type": "jakarta.persistence.EmbeddedId"
+    },
+    {
+      "type": "jakarta.persistence.Entity"
+    },
+    {
+      "type": "jakarta.persistence.EntityListeners"
+    },
+    {
+      "type": "jakarta.persistence.EntityResult"
+    },
+    {
+      "type": "jakarta.persistence.EntityResult[]"
+    },
+    {
+      "type": "jakarta.persistence.Enumerated"
+    },
+    {
+      "type": "jakarta.persistence.EnumeratedValue"
+    },
+    {
+      "type": "jakarta.persistence.ExcludeDefaultListeners"
+    },
+    {
+      "type": "jakarta.persistence.ExcludeSuperclassListeners"
+    },
+    {
+      "type": "jakarta.persistence.FieldResult"
+    },
+    {
+      "type": "jakarta.persistence.FieldResult[]"
+    },
+    {
+      "type": "jakarta.persistence.ForeignKey"
+    },
+    {
+      "type": "jakarta.persistence.GeneratedValue"
+    },
+    {
+      "type": "jakarta.persistence.Id"
+    },
+    {
+      "type": "jakarta.persistence.IdClass"
+    },
+    {
+      "type": "jakarta.persistence.Index"
+    },
+    {
+      "type": "jakarta.persistence.Index[]"
+    },
+    {
+      "type": "jakarta.persistence.Inheritance"
+    },
+    {
+      "type": "jakarta.persistence.JoinColumn"
+    },
+    {
+      "type": "jakarta.persistence.JoinColumn[]"
+    },
+    {
+      "type": "jakarta.persistence.JoinColumns"
+    },
+    {
+      "type": "jakarta.persistence.JoinTable"
+    },
+    {
+      "type": "jakarta.persistence.Lob"
+    },
+    {
+      "type": "jakarta.persistence.ManyToMany"
+    },
+    {
+      "type": "jakarta.persistence.ManyToOne"
+    },
+    {
+      "type": "jakarta.persistence.MapKey"
+    },
+    {
+      "type": "jakarta.persistence.MapKeyClass"
+    },
+    {
+      "type": "jakarta.persistence.MapKeyColumn"
+    },
+    {
+      "type": "jakarta.persistence.MapKeyEnumerated"
+    },
+    {
+      "type": "jakarta.persistence.MapKeyJoinColumn"
+    },
+    {
+      "type": "jakarta.persistence.MapKeyJoinColumn[]"
+    },
+    {
+      "type": "jakarta.persistence.MapKeyJoinColumns"
+    },
+    {
+      "type": "jakarta.persistence.MapKeyTemporal"
+    },
+    {
+      "type": "jakarta.persistence.MappedSuperclass"
+    },
+    {
+      "type": "jakarta.persistence.MapsId"
+    },
+    {
+      "type": "jakarta.persistence.NamedAttributeNode"
+    },
+    {
+      "type": "jakarta.persistence.NamedAttributeNode[]"
+    },
+    {
+      "type": "jakarta.persistence.NamedEntityGraph"
+    },
+    {
+      "type": "jakarta.persistence.NamedEntityGraph[]"
+    },
+    {
+      "type": "jakarta.persistence.NamedEntityGraphs"
+    },
+    {
+      "type": "jakarta.persistence.NamedNativeQueries"
+    },
+    {
+      "type": "jakarta.persistence.NamedNativeQuery"
+    },
+    {
+      "type": "jakarta.persistence.NamedNativeQuery[]"
+    },
+    {
+      "type": "jakarta.persistence.NamedQueries"
+    },
+    {
+      "type": "jakarta.persistence.NamedQuery"
+    },
+    {
+      "type": "jakarta.persistence.NamedQuery[]"
+    },
+    {
+      "type": "jakarta.persistence.NamedStoredProcedureQueries"
+    },
+    {
+      "type": "jakarta.persistence.NamedStoredProcedureQuery"
+    },
+    {
+      "type": "jakarta.persistence.NamedStoredProcedureQuery[]"
+    },
+    {
+      "type": "jakarta.persistence.NamedSubgraph"
+    },
+    {
+      "type": "jakarta.persistence.NamedSubgraph[]"
+    },
+    {
+      "type": "jakarta.persistence.OneToMany"
+    },
+    {
+      "type": "jakarta.persistence.OneToOne"
+    },
+    {
+      "type": "jakarta.persistence.OrderBy"
+    },
+    {
+      "type": "jakarta.persistence.OrderColumn"
+    },
+    {
+      "type": "jakarta.persistence.PostLoad"
+    },
+    {
+      "type": "jakarta.persistence.PostPersist"
+    },
+    {
+      "type": "jakarta.persistence.PostRemove"
+    },
+    {
+      "type": "jakarta.persistence.PostUpdate"
+    },
+    {
+      "type": "jakarta.persistence.PrePersist"
+    },
+    {
+      "type": "jakarta.persistence.PreRemove"
+    },
+    {
+      "type": "jakarta.persistence.PreUpdate"
+    },
+    {
+      "type": "jakarta.persistence.PrimaryKeyJoinColumn"
+    },
+    {
+      "type": "jakarta.persistence.PrimaryKeyJoinColumn[]"
+    },
+    {
+      "type": "jakarta.persistence.PrimaryKeyJoinColumns"
+    },
+    {
+      "type": "jakarta.persistence.QueryHint"
+    },
+    {
+      "type": "jakarta.persistence.QueryHint[]"
+    },
+    {
+      "type": "jakarta.persistence.SecondaryTable"
+    },
+    {
+      "type": "jakarta.persistence.SecondaryTable[]"
+    },
+    {
+      "type": "jakarta.persistence.SecondaryTables"
+    },
+    {
+      "type": "jakarta.persistence.SequenceGenerator"
+    },
+    {
+      "type": "jakarta.persistence.SequenceGenerator[]"
+    },
+    {
+      "type": "jakarta.persistence.SequenceGenerators"
+    },
+    {
+      "type": "jakarta.persistence.SqlResultSetMapping"
+    },
+    {
+      "type": "jakarta.persistence.SqlResultSetMapping[]"
+    },
+    {
+      "type": "jakarta.persistence.SqlResultSetMappings"
+    },
+    {
+      "type": "jakarta.persistence.StoredProcedureParameter"
+    },
+    {
+      "type": "jakarta.persistence.StoredProcedureParameter[]"
+    },
+    {
+      "type": "jakarta.persistence.Table"
+    },
+    {
+      "type": "jakarta.persistence.TableGenerator"
+    },
+    {
+      "type": "jakarta.persistence.TableGenerator[]"
+    },
+    {
+      "type": "jakarta.persistence.TableGenerators"
+    },
+    {
+      "type": "jakarta.persistence.Temporal"
+    },
+    {
+      "type": "jakarta.persistence.Transient"
+    },
+    {
+      "type": "jakarta.persistence.UniqueConstraint"
+    },
+    {
+      "type": "jakarta.persistence.UniqueConstraint[]"
+    },
+    {
+      "type": "jakarta.persistence.Version"
+    },
+    {
+      "type": "jakarta.xml.bind.JAXBContext"
+    },
+    {
+      "type": "java.io.Externalizable"
+    },
+    {
+      "type": "java.io.Serializable"
+    },
+    {
+      "type": "java.lang.Boolean",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getBoolean",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.lang.Byte"
+    },
+    {
+      "type": "java.lang.CharSequence"
+    },
+    {
+      "type": "java.lang.Class",
+      "methods": [
+        {
+          "name": "getModule",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.lang.ClassLoader",
+      "fields": [
+        {
+          "name": "classLoaderValueMap"
+        }
+      ]
+    },
+    {
+      "type": "java.lang.Class[]"
+    },
+    {
+      "type": "java.lang.Cloneable"
+    },
+    {
+      "type": "java.lang.Comparable"
+    },
+    {
+      "type": "java.lang.Deprecated"
+    },
+    {
+      "type": "java.lang.Double"
+    },
+    {
+      "type": "java.lang.Enum"
+    },
+    {
+      "type": "java.lang.Float"
+    },
+    {
+      "type": "java.lang.FunctionalInterface"
+    },
+    {
+      "type": "java.lang.Integer"
+    },
+    {
+      "type": "java.lang.Iterable"
+    },
+    {
+      "type": "java.lang.Long"
+    },
+    {
+      "type": "java.lang.Module",
+      "methods": [
+        {
+          "name": "isNativeAccessEnabled",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.lang.Number"
+    },
+    {
+      "type": "java.lang.Object"
+    },
+    {
+      "type": "java.lang.Object[]"
+    },
+    {
+      "type": "java.lang.ProcessHandle",
+      "methods": [
+        {
+          "name": "current",
+          "parameterTypes": []
+        },
+        {
+          "name": "pid",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.lang.Short"
+    },
+    {
+      "type": "java.lang.String"
+    },
+    {
+      "type": "java.lang.String[]"
+    },
+    {
+      "type": "java.lang.Thread",
+      "methods": [
+        {
+          "name": "isVirtual",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.lang.annotation.Annotation"
+    },
+    {
+      "type": "java.lang.annotation.Documented"
+    },
+    {
+      "type": "java.lang.annotation.ElementType"
+    },
+    {
+      "type": "java.lang.annotation.Inherited"
+    },
+    {
+      "type": "java.lang.annotation.Retention"
+    },
+    {
+      "type": "java.lang.annotation.RetentionPolicy"
+    },
+    {
+      "type": "java.lang.annotation.Target"
+    },
+    {
+      "type": "java.lang.foreign.Arena",
+      "methods": [
+        {
+          "name": "ofShared",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.lang.foreign.MemorySegment",
+      "methods": [
+        {
+          "name": "address",
+          "parameterTypes": []
+        },
+        {
+          "name": "asByteBuffer",
+          "parameterTypes": []
+        },
+        {
+          "name": "ofBuffer",
+          "parameterTypes": [
+            "java.nio.Buffer"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.lang.foreign.SegmentAllocator",
+      "methods": [
+        {
+          "name": "allocate",
+          "parameterTypes": [
+            "long"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.lang.invoke.MethodHandles",
+      "methods": [
+        {
+          "name": "byteArrayViewVarHandle",
+          "parameterTypes": [
+            "java.lang.Class",
+            "java.nio.ByteOrder"
+          ]
+        },
+        {
+          "name": "byteBufferViewVarHandle",
+          "parameterTypes": [
+            "java.lang.Class",
+            "java.nio.ByteOrder"
+          ]
+        },
+        {
+          "name": "privateLookupIn",
+          "parameterTypes": [
+            "java.lang.Class",
+            "java.lang.invoke.MethodHandles$Lookup"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.lang.invoke.MethodHandles$Lookup",
+      "methods": [
+        {
+          "name": "findVarHandle",
+          "parameterTypes": [
+            "java.lang.Class",
+            "java.lang.String",
+            "java.lang.Class"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.lang.invoke.VarHandle",
+      "methods": [
+        {
+          "name": "acquireFence",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.math.BigDecimal"
+    },
+    {
+      "type": "java.math.BigInteger"
+    },
+    {
+      "type": "java.net.URL"
+    },
+    {
+      "type": "java.net.UnixDomainSocketAddress",
+      "methods": [
+        {
+          "name": "getPath",
+          "parameterTypes": []
+        },
+        {
+          "name": "of",
+          "parameterTypes": [
+            "java.nio.file.Path"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.nio.ByteBuffer",
+      "methods": [
+        {
+          "name": "alignedSlice",
+          "parameterTypes": [
+            "int"
+          ]
+        },
+        {
+          "name": "put",
+          "parameterTypes": [
+            "int",
+            "java.nio.ByteBuffer",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "put",
+          "parameterTypes": [
+            "int",
+            "byte[]",
+            "int",
+            "int"
+          ]
+        },
+        {
+          "name": "slice",
+          "parameterTypes": [
+            "int",
+            "int"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.nio.channels.spi.SelectorProvider"
+    },
+    {
+      "type": "java.sql.Blob"
+    },
+    {
+      "type": "java.sql.Clob"
+    },
+    {
+      "type": "java.sql.Date"
+    },
+    {
+      "type": "java.sql.NClob"
+    },
+    {
+      "type": "java.sql.Time"
+    },
+    {
+      "type": "java.sql.Timestamp"
+    },
+    {
+      "type": "java.sql.Types",
+      "fields": [
+        {
+          "name": "ARRAY"
+        },
+        {
+          "name": "BIGINT"
+        },
+        {
+          "name": "BINARY"
+        },
+        {
+          "name": "BIT"
+        },
+        {
+          "name": "BLOB"
+        },
+        {
+          "name": "BOOLEAN"
+        },
+        {
+          "name": "CHAR"
+        },
+        {
+          "name": "CLOB"
+        },
+        {
+          "name": "DATALINK"
+        },
+        {
+          "name": "DATE"
+        },
+        {
+          "name": "DECIMAL"
+        },
+        {
+          "name": "DISTINCT"
+        },
+        {
+          "name": "DOUBLE"
+        },
+        {
+          "name": "FLOAT"
+        },
+        {
+          "name": "INTEGER"
+        },
+        {
+          "name": "JAVA_OBJECT"
+        },
+        {
+          "name": "LONGNVARCHAR"
+        },
+        {
+          "name": "LONGVARBINARY"
+        },
+        {
+          "name": "LONGVARCHAR"
+        },
+        {
+          "name": "NCHAR"
+        },
+        {
+          "name": "NCLOB"
+        },
+        {
+          "name": "NULL"
+        },
+        {
+          "name": "NUMERIC"
+        },
+        {
+          "name": "NVARCHAR"
+        },
+        {
+          "name": "OTHER"
+        },
+        {
+          "name": "REAL"
+        },
+        {
+          "name": "REF"
+        },
+        {
+          "name": "REF_CURSOR"
+        },
+        {
+          "name": "ROWID"
+        },
+        {
+          "name": "SMALLINT"
+        },
+        {
+          "name": "SQLXML"
+        },
+        {
+          "name": "STRUCT"
+        },
+        {
+          "name": "TIME"
+        },
+        {
+          "name": "TIMESTAMP"
+        },
+        {
+          "name": "TIMESTAMP_WITH_TIMEZONE"
+        },
+        {
+          "name": "TIME_WITH_TIMEZONE"
+        },
+        {
+          "name": "TINYINT"
+        },
+        {
+          "name": "VARBINARY"
+        },
+        {
+          "name": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "type": "java.time.Instant"
+    },
+    {
+      "type": "java.time.LocalDate"
+    },
+    {
+      "type": "java.time.LocalDateTime"
+    },
+    {
+      "type": "java.time.LocalTime"
+    },
+    {
+      "type": "java.time.OffsetDateTime"
+    },
+    {
+      "type": "java.time.OffsetTime"
+    },
+    {
+      "type": "java.time.ZonedDateTime"
+    },
+    {
+      "type": "java.time.chrono.ChronoLocalDate"
+    },
+    {
+      "type": "java.time.chrono.ChronoLocalDateTime"
+    },
+    {
+      "type": "java.time.chrono.ChronoZonedDateTime"
+    },
+    {
+      "type": "java.time.temporal.Temporal"
+    },
+    {
+      "type": "java.time.temporal.TemporalAccessor"
+    },
+    {
+      "type": "java.time.temporal.TemporalAdjuster"
+    },
+    {
+      "type": "java.util.Collection"
+    },
+    {
+      "type": "java.util.Comparator"
+    },
+    {
+      "type": "java.util.Date"
+    },
+    {
+      "type": "java.util.List"
+    },
+    {
+      "type": "java.util.Locale"
+    },
+    {
+      "type": "java.util.Map"
+    },
+    {
+      "type": "java.util.Set"
+    },
+    {
+      "type": "java.util.SortedMap"
+    },
+    {
+      "type": "java.util.SortedSet"
+    },
+    {
+      "type": "java.util.SplittableRandom",
+      "methods": [
+        {
+          "name": "nextBytes",
+          "parameterTypes": [
+            "byte[]"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.util.TimeZone"
+    },
+    {
+      "type": "java.util.UUID"
+    },
+    {
+      "type": "java.util.function.BiConsumer"
+    },
+    {
+      "type": "java.util.function.BiFunction"
+    },
+    {
+      "type": "java.util.function.Consumer"
+    },
+    {
+      "type": "java.util.function.Function"
+    },
+    {
+      "type": "jdk.internal.misc.Unsafe"
+    },
+    {
+      "type": "org.apache.logging.log4j.LogManager"
+    },
+    {
+      "type": "org.apache.logging.log4j.Logger"
+    },
+    {
+      "type": "org.apache.logging.log4j.spi.AbstractLogger"
+    },
+    {
+      "type": "org.apache.logging.log4j.util.EnvironmentPropertySource"
+    },
+    {
+      "type": "org.apache.logging.log4j.util.SystemPropertiesPropertySource"
+    },
+    {
+      "type": "org.hibernate.annotations.Any"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyDiscriminator"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyDiscriminatorImplicitValues"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyDiscriminatorValue"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyDiscriminatorValue[]"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyDiscriminatorValues"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyKeyJavaClass"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyKeyJavaType"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyKeyJdbcType"
+    },
+    {
+      "type": "org.hibernate.annotations.AnyKeyJdbcTypeCode"
+    },
+    {
+      "type": "org.hibernate.annotations.Array"
+    },
+    {
+      "type": "org.hibernate.annotations.AttributeAccessor"
+    },
+    {
+      "type": "org.hibernate.annotations.AttributeBinderType"
+    },
+    {
+      "type": "org.hibernate.annotations.Bag"
+    },
+    {
+      "type": "org.hibernate.annotations.BatchSize"
+    },
+    {
+      "type": "org.hibernate.annotations.Cache"
+    },
+    {
+      "type": "org.hibernate.annotations.Cascade"
+    },
+    {
+      "type": "org.hibernate.annotations.CascadeType[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Check"
+    },
+    {
+      "type": "org.hibernate.annotations.Check[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Checks"
+    },
+    {
+      "type": "org.hibernate.annotations.Collate"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionId"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionIdJavaClass"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionIdJavaType"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionIdJdbcType"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionIdJdbcTypeCode"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionIdMutability"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionIdType"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionType"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionTypeRegistration"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionTypeRegistration[]"
+    },
+    {
+      "type": "org.hibernate.annotations.CollectionTypeRegistrations"
+    },
+    {
+      "type": "org.hibernate.annotations.ColumnDefault"
+    },
+    {
+      "type": "org.hibernate.annotations.ColumnTransformer"
+    },
+    {
+      "type": "org.hibernate.annotations.ColumnTransformer[]"
+    },
+    {
+      "type": "org.hibernate.annotations.ColumnTransformers"
+    },
+    {
+      "type": "org.hibernate.annotations.Comment"
+    },
+    {
+      "type": "org.hibernate.annotations.Comment[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Comments"
+    },
+    {
+      "type": "org.hibernate.annotations.CompositeType"
+    },
+    {
+      "type": "org.hibernate.annotations.CompositeTypeRegistration"
+    },
+    {
+      "type": "org.hibernate.annotations.CompositeTypeRegistration[]"
+    },
+    {
+      "type": "org.hibernate.annotations.CompositeTypeRegistrations"
+    },
+    {
+      "type": "org.hibernate.annotations.ConcreteProxy"
+    },
+    {
+      "type": "org.hibernate.annotations.ConverterRegistration"
+    },
+    {
+      "type": "org.hibernate.annotations.ConverterRegistration[]"
+    },
+    {
+      "type": "org.hibernate.annotations.ConverterRegistrations"
+    },
+    {
+      "type": "org.hibernate.annotations.CreationTimestamp"
+    },
+    {
+      "type": "org.hibernate.annotations.CurrentTimestamp"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Check"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Check[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Checks"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$ColumnDefault"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$ColumnDefault[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$ColumnDefaults"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$DiscriminatorFormula"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$DiscriminatorFormula[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$DiscriminatorFormulas"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$FilterDefOverrides"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$FilterDefs"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$FilterDefs[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$FilterOverrides"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Filters"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Filters[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Formula"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Formula[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Formulas"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$GeneratedColumn"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$GeneratedColumn[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$GeneratedColumns"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$JoinFormula"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$JoinFormula[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$JoinFormulas"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLDelete"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLDeleteAll"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLDeleteAll[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLDeleteAlls"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLDelete[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLDeletes"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLInsert"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLInsert[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLInserts"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLOrder"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLOrder[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLOrders"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLRestriction"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLRestriction[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLRestrictions"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLSelect"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLSelect[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLSelects"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLUpdate"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLUpdate[]"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$SQLUpdates"
+    },
+    {
+      "type": "org.hibernate.annotations.DialectOverride$Version"
+    },
+    {
+      "type": "org.hibernate.annotations.DiscriminatorFormula"
+    },
+    {
+      "type": "org.hibernate.annotations.DiscriminatorOptions"
+    },
+    {
+      "type": "org.hibernate.annotations.DynamicInsert"
+    },
+    {
+      "type": "org.hibernate.annotations.DynamicUpdate"
+    },
+    {
+      "type": "org.hibernate.annotations.EmbeddableInstantiator"
+    },
+    {
+      "type": "org.hibernate.annotations.EmbeddableInstantiatorRegistration"
+    },
+    {
+      "type": "org.hibernate.annotations.EmbeddableInstantiatorRegistration[]"
+    },
+    {
+      "type": "org.hibernate.annotations.EmbeddableInstantiatorRegistrations"
+    },
+    {
+      "type": "org.hibernate.annotations.EmbeddedColumnNaming"
+    },
+    {
+      "type": "org.hibernate.annotations.EmbeddedTable"
+    },
+    {
+      "type": "org.hibernate.annotations.Fetch"
+    },
+    {
+      "type": "org.hibernate.annotations.FetchProfile"
+    },
+    {
+      "type": "org.hibernate.annotations.FetchProfile$FetchOverride[]"
+    },
+    {
+      "type": "org.hibernate.annotations.FetchProfileOverride"
+    },
+    {
+      "type": "org.hibernate.annotations.FetchProfileOverride[]"
+    },
+    {
+      "type": "org.hibernate.annotations.FetchProfileOverrides"
+    },
+    {
+      "type": "org.hibernate.annotations.FetchProfile[]"
+    },
+    {
+      "type": "org.hibernate.annotations.FetchProfiles"
+    },
+    {
+      "type": "org.hibernate.annotations.Filter"
+    },
+    {
+      "type": "org.hibernate.annotations.FilterDef"
+    },
+    {
+      "type": "org.hibernate.annotations.FilterDef[]"
+    },
+    {
+      "type": "org.hibernate.annotations.FilterDefs"
+    },
+    {
+      "type": "org.hibernate.annotations.FilterJoinTable"
+    },
+    {
+      "type": "org.hibernate.annotations.FilterJoinTable[]"
+    },
+    {
+      "type": "org.hibernate.annotations.FilterJoinTables"
+    },
+    {
+      "type": "org.hibernate.annotations.Filter[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Filters"
+    },
+    {
+      "type": "org.hibernate.annotations.Formula"
+    },
+    {
+      "type": "org.hibernate.annotations.FractionalSeconds"
+    },
+    {
+      "type": "org.hibernate.annotations.Generated"
+    },
+    {
+      "type": "org.hibernate.annotations.GeneratedColumn"
+    },
+    {
+      "type": "org.hibernate.annotations.GenericGenerator"
+    },
+    {
+      "type": "org.hibernate.annotations.GenericGenerator[]"
+    },
+    {
+      "type": "org.hibernate.annotations.GenericGenerators"
+    },
+    {
+      "type": "org.hibernate.annotations.HQLSelect"
+    },
+    {
+      "type": "org.hibernate.annotations.IdGeneratorType"
+    },
+    {
+      "type": "org.hibernate.annotations.Immutable"
+    },
+    {
+      "type": "org.hibernate.annotations.Imported"
+    },
+    {
+      "type": "org.hibernate.annotations.Instantiator"
+    },
+    {
+      "type": "org.hibernate.annotations.JavaType"
+    },
+    {
+      "type": "org.hibernate.annotations.JavaTypeRegistration"
+    },
+    {
+      "type": "org.hibernate.annotations.JavaTypeRegistration[]"
+    },
+    {
+      "type": "org.hibernate.annotations.JavaTypeRegistrations"
+    },
+    {
+      "type": "org.hibernate.annotations.JdbcType"
+    },
+    {
+      "type": "org.hibernate.annotations.JdbcTypeCode"
+    },
+    {
+      "type": "org.hibernate.annotations.JdbcTypeRegistration"
+    },
+    {
+      "type": "org.hibernate.annotations.JdbcTypeRegistration[]"
+    },
+    {
+      "type": "org.hibernate.annotations.JdbcTypeRegistrations"
+    },
+    {
+      "type": "org.hibernate.annotations.JoinColumnOrFormula"
+    },
+    {
+      "type": "org.hibernate.annotations.JoinColumnOrFormula[]"
+    },
+    {
+      "type": "org.hibernate.annotations.JoinColumnsOrFormulas"
+    },
+    {
+      "type": "org.hibernate.annotations.JoinFormula"
+    },
+    {
+      "type": "org.hibernate.annotations.LazyGroup"
+    },
+    {
+      "type": "org.hibernate.annotations.ListIndexBase"
+    },
+    {
+      "type": "org.hibernate.annotations.ListIndexJavaType"
+    },
+    {
+      "type": "org.hibernate.annotations.ListIndexJdbcType"
+    },
+    {
+      "type": "org.hibernate.annotations.ListIndexJdbcTypeCode"
+    },
+    {
+      "type": "org.hibernate.annotations.ManyToAny"
+    },
+    {
+      "type": "org.hibernate.annotations.MapKeyCompositeType"
+    },
+    {
+      "type": "org.hibernate.annotations.MapKeyJavaType"
+    },
+    {
+      "type": "org.hibernate.annotations.MapKeyJdbcType"
+    },
+    {
+      "type": "org.hibernate.annotations.MapKeyJdbcTypeCode"
+    },
+    {
+      "type": "org.hibernate.annotations.MapKeyMutability"
+    },
+    {
+      "type": "org.hibernate.annotations.MapKeyType"
+    },
+    {
+      "type": "org.hibernate.annotations.Mutability"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedEntityGraph"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedEntityGraph[]"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedEntityGraphs"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedNativeQueries"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedNativeQuery"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedNativeQuery[]"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedQueries"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedQuery"
+    },
+    {
+      "type": "org.hibernate.annotations.NamedQuery[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Nationalized"
+    },
+    {
+      "type": "org.hibernate.annotations.NativeGenerator"
+    },
+    {
+      "type": "org.hibernate.annotations.NaturalId"
+    },
+    {
+      "type": "org.hibernate.annotations.NaturalIdCache"
+    },
+    {
+      "type": "org.hibernate.annotations.NaturalIdClass"
+    },
+    {
+      "type": "org.hibernate.annotations.NotFound"
+    },
+    {
+      "type": "org.hibernate.annotations.OnDelete"
+    },
+    {
+      "type": "org.hibernate.annotations.OptimisticLock"
+    },
+    {
+      "type": "org.hibernate.annotations.OptimisticLocking"
+    },
+    {
+      "type": "org.hibernate.annotations.ParamDef"
+    },
+    {
+      "type": "org.hibernate.annotations.ParamDef[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Parameter"
+    },
+    {
+      "type": "org.hibernate.annotations.Parameter[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Parent"
+    },
+    {
+      "type": "org.hibernate.annotations.PartitionKey"
+    },
+    {
+      "type": "org.hibernate.annotations.PropertyRef"
+    },
+    {
+      "type": "org.hibernate.annotations.QueryCacheLayout"
+    },
+    {
+      "type": "org.hibernate.annotations.RowId"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLDelete"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLDeleteAll"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLDelete[]"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLDeletes"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLInsert"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLInsert[]"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLInserts"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLJoinTableRestriction"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLOrder"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLRestriction"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLSelect"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLUpdate"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLUpdate[]"
+    },
+    {
+      "type": "org.hibernate.annotations.SQLUpdates"
+    },
+    {
+      "type": "org.hibernate.annotations.SecondaryRow"
+    },
+    {
+      "type": "org.hibernate.annotations.SecondaryRow[]"
+    },
+    {
+      "type": "org.hibernate.annotations.SecondaryRows"
+    },
+    {
+      "type": "org.hibernate.annotations.SoftDelete"
+    },
+    {
+      "type": "org.hibernate.annotations.SortComparator"
+    },
+    {
+      "type": "org.hibernate.annotations.SortNatural"
+    },
+    {
+      "type": "org.hibernate.annotations.Source"
+    },
+    {
+      "type": "org.hibernate.annotations.SqlFragmentAlias"
+    },
+    {
+      "type": "org.hibernate.annotations.SqlFragmentAlias[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Struct"
+    },
+    {
+      "type": "org.hibernate.annotations.Subselect"
+    },
+    {
+      "type": "org.hibernate.annotations.Synchronize"
+    },
+    {
+      "type": "org.hibernate.annotations.TargetEmbeddable"
+    },
+    {
+      "type": "org.hibernate.annotations.Temporal"
+    },
+    {
+      "type": "org.hibernate.annotations.Temporal$Excluded"
+    },
+    {
+      "type": "org.hibernate.annotations.Temporal$HistoryPartitioning"
+    },
+    {
+      "type": "org.hibernate.annotations.Temporal$HistoryTable"
+    },
+    {
+      "type": "org.hibernate.annotations.TenantId"
+    },
+    {
+      "type": "org.hibernate.annotations.TimeZoneColumn"
+    },
+    {
+      "type": "org.hibernate.annotations.TimeZoneStorage"
+    },
+    {
+      "type": "org.hibernate.annotations.Type"
+    },
+    {
+      "type": "org.hibernate.annotations.TypeBinderType"
+    },
+    {
+      "type": "org.hibernate.annotations.TypeRegistration"
+    },
+    {
+      "type": "org.hibernate.annotations.TypeRegistration[]"
+    },
+    {
+      "type": "org.hibernate.annotations.TypeRegistrations"
+    },
+    {
+      "type": "org.hibernate.annotations.UpdateTimestamp"
+    },
+    {
+      "type": "org.hibernate.annotations.UuidGenerator"
+    },
+    {
+      "type": "org.hibernate.annotations.ValueGenerationType"
+    },
+    {
+      "type": "org.hibernate.annotations.View"
+    },
+    {
+      "type": "org.hibernate.boot.BootLogging_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.boot.cfgxml.internal.CfgXmlAccessServiceImpl"
+    },
+    {
+      "type": "org.hibernate.boot.internal.Abstract"
+    },
+    {
+      "type": "org.hibernate.boot.internal.AnyKeyType"
+    },
+    {
+      "type": "org.hibernate.boot.internal.CollectionClassification"
+    },
+    {
+      "type": "org.hibernate.boot.internal.Extends"
+    },
+    {
+      "type": "org.hibernate.boot.internal.Target"
+    },
+    {
+      "type": "org.hibernate.boot.model.naming.ImplicitNamingStrategyJpaCompliantImpl",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.boot.model.relational.ColumnOrderingStrategyStandard",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.boot.models.DialectOverrideAnnotations",
+      "fields": [
+        {
+          "name": "DIALECT_OVERRIDE_CHECK"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_CHECKS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_COLUMN_DEFAULT"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_COLUMN_DEFAULTS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_DISCRIMINATOR_FORMULA"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_DISCRIMINATOR_FORMULAS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_FILTERS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_FILTER_DEFS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_FILTER_DEF_OVERRIDES"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_FILTER_OVERRIDES"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_FORMULA"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_FORMULAS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_GENERATED_COLUMN"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_GENERATED_COLUMNS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_JOIN_FORMULA"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_JOIN_FORMULAS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_DELETE"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_DELETES"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_DELETE_ALL"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_DELETE_ALLS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_INSERT"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_INSERTS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_ORDER"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_ORDERS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_RESTRICTION"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_RESTRICTIONS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_SELECT"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_SELECTS"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_UPDATE"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_SQL_UPDATES"
+        },
+        {
+          "name": "DIALECT_OVERRIDE_VERSION"
+        },
+        {
+          "name": "FETCH_PROFILE_OVERRIDE"
+        },
+        {
+          "name": "FETCH_PROFILE_OVERRIDES"
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.boot.models.HibernateAnnotations",
+      "fields": [
+        {
+          "name": "ANY"
+        },
+        {
+          "name": "ANY_DISCRIMINATOR"
+        },
+        {
+          "name": "ANY_DISCRIMINATOR_IMPLICIT_VALUES"
+        },
+        {
+          "name": "ANY_DISCRIMINATOR_VALUE"
+        },
+        {
+          "name": "ANY_DISCRIMINATOR_VALUES"
+        },
+        {
+          "name": "ANY_KEY_JAVA_CLASS"
+        },
+        {
+          "name": "ANY_KEY_JAVA_TYPE"
+        },
+        {
+          "name": "ANY_KEY_JDBC_TYPE"
+        },
+        {
+          "name": "ANY_KEY_JDBC_TYPE_CODE"
+        },
+        {
+          "name": "ANY_KEY_TYPE"
+        },
+        {
+          "name": "ARRAY"
+        },
+        {
+          "name": "ATTRIBUTE_ACCESSOR"
+        },
+        {
+          "name": "ATTRIBUTE_BINDER_TYPE"
+        },
+        {
+          "name": "BAG"
+        },
+        {
+          "name": "BATCH_SIZE"
+        },
+        {
+          "name": "CACHE"
+        },
+        {
+          "name": "CASCADE"
+        },
+        {
+          "name": "CHECK"
+        },
+        {
+          "name": "CHECKS"
+        },
+        {
+          "name": "COLLATE"
+        },
+        {
+          "name": "COLLECTION_CLASSIFICATION"
+        },
+        {
+          "name": "COLLECTION_ID"
+        },
+        {
+          "name": "COLLECTION_ID_JAVA_CLASS"
+        },
+        {
+          "name": "COLLECTION_ID_JAVA_TYPE"
+        },
+        {
+          "name": "COLLECTION_ID_JDBC_TYPE"
+        },
+        {
+          "name": "COLLECTION_ID_JDBC_TYPE_CODE"
+        },
+        {
+          "name": "COLLECTION_ID_MUTABILITY"
+        },
+        {
+          "name": "COLLECTION_ID_TYPE"
+        },
+        {
+          "name": "COLLECTION_TYPE"
+        },
+        {
+          "name": "COLLECTION_TYPE_REGISTRATION"
+        },
+        {
+          "name": "COLLECTION_TYPE_REGISTRATIONS"
+        },
+        {
+          "name": "COLUMN_DEFAULT"
+        },
+        {
+          "name": "COLUMN_TRANSFORMER"
+        },
+        {
+          "name": "COLUMN_TRANSFORMERS"
+        },
+        {
+          "name": "COMMENT"
+        },
+        {
+          "name": "COMMENTS"
+        },
+        {
+          "name": "COMPOSITE_TYPE"
+        },
+        {
+          "name": "COMPOSITE_TYPE_REGISTRATION"
+        },
+        {
+          "name": "COMPOSITE_TYPE_REGISTRATIONS"
+        },
+        {
+          "name": "CONCRETE_PROXY"
+        },
+        {
+          "name": "CONVERTER_REGISTRATION"
+        },
+        {
+          "name": "CONVERTER_REGISTRATIONS"
+        },
+        {
+          "name": "CREATION_TIMESTAMP"
+        },
+        {
+          "name": "CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "DISCRIMINATOR_FORMULA"
+        },
+        {
+          "name": "DISCRIMINATOR_OPTIONS"
+        },
+        {
+          "name": "DYNAMIC_INSERT"
+        },
+        {
+          "name": "DYNAMIC_UPDATE"
+        },
+        {
+          "name": "EMBEDDABLE_INSTANTIATOR"
+        },
+        {
+          "name": "EMBEDDABLE_INSTANTIATOR_REGISTRATION"
+        },
+        {
+          "name": "EMBEDDABLE_INSTANTIATOR_REGISTRATIONS"
+        },
+        {
+          "name": "EMBEDDED_COLUMN_NAMING"
+        },
+        {
+          "name": "EMBEDDED_TABLE"
+        },
+        {
+          "name": "FETCH"
+        },
+        {
+          "name": "FETCH_PROFILE"
+        },
+        {
+          "name": "FETCH_PROFILES"
+        },
+        {
+          "name": "FILTER"
+        },
+        {
+          "name": "FILTERS"
+        },
+        {
+          "name": "FILTER_DEF"
+        },
+        {
+          "name": "FILTER_DEFS"
+        },
+        {
+          "name": "FILTER_JOIN_TABLE"
+        },
+        {
+          "name": "FILTER_JOIN_TABLES"
+        },
+        {
+          "name": "FORMULA"
+        },
+        {
+          "name": "FRACTIONAL_SECONDS"
+        },
+        {
+          "name": "GENERATED"
+        },
+        {
+          "name": "GENERATED_COLUMN"
+        },
+        {
+          "name": "GENERIC_GENERATOR"
+        },
+        {
+          "name": "GENERIC_GENERATORS"
+        },
+        {
+          "name": "HQL_SELECT"
+        },
+        {
+          "name": "ID_GENERATOR_TYPE"
+        },
+        {
+          "name": "IMMUTABLE"
+        },
+        {
+          "name": "IMPORTED"
+        },
+        {
+          "name": "INSTANTIATOR"
+        },
+        {
+          "name": "JAVA_TYPE"
+        },
+        {
+          "name": "JAVA_TYPE_REGISTRATION"
+        },
+        {
+          "name": "JAVA_TYPE_REGISTRATIONS"
+        },
+        {
+          "name": "JDBC_TYPE"
+        },
+        {
+          "name": "JDBC_TYPE_CODE"
+        },
+        {
+          "name": "JDBC_TYPE_REGISTRATION"
+        },
+        {
+          "name": "JDBC_TYPE_REGISTRATIONS"
+        },
+        {
+          "name": "JOIN_COLUMNS_OR_FORMULAS"
+        },
+        {
+          "name": "JOIN_COLUMN_OR_FORMULA"
+        },
+        {
+          "name": "JOIN_FORMULA"
+        },
+        {
+          "name": "LAZY_GROUP"
+        },
+        {
+          "name": "LIST_INDEX_BASE"
+        },
+        {
+          "name": "LIST_INDEX_JAVA_TYPE"
+        },
+        {
+          "name": "LIST_INDEX_JDBC_TYPE"
+        },
+        {
+          "name": "LIST_INDEX_JDBC_TYPE_CODE"
+        },
+        {
+          "name": "MANY_TO_ANY"
+        },
+        {
+          "name": "MAP_KEY_COMPOSITE_TYPE"
+        },
+        {
+          "name": "MAP_KEY_JAVA_TYPE"
+        },
+        {
+          "name": "MAP_KEY_JDBC_TYPE"
+        },
+        {
+          "name": "MAP_KEY_JDBC_TYPE_CODE"
+        },
+        {
+          "name": "MAP_KEY_MUTABILITY"
+        },
+        {
+          "name": "MAP_KEY_TYPE"
+        },
+        {
+          "name": "MUTABILITY"
+        },
+        {
+          "name": "NAMED_ENTITY_GRAPH"
+        },
+        {
+          "name": "NAMED_ENTITY_GRAPHS"
+        },
+        {
+          "name": "NAMED_NATIVE_QUERIES"
+        },
+        {
+          "name": "NAMED_NATIVE_QUERY"
+        },
+        {
+          "name": "NAMED_QUERIES"
+        },
+        {
+          "name": "NAMED_QUERY"
+        },
+        {
+          "name": "NATIONALIZED"
+        },
+        {
+          "name": "NATIVE_GENERATOR"
+        },
+        {
+          "name": "NATURAL_ID"
+        },
+        {
+          "name": "NATURAL_ID_CACHE"
+        },
+        {
+          "name": "NATURAL_ID_CLASS"
+        },
+        {
+          "name": "NOT_FOUND"
+        },
+        {
+          "name": "ON_DELETE"
+        },
+        {
+          "name": "OPTIMISTIC_LOCK"
+        },
+        {
+          "name": "OPTIMISTIC_LOCKING"
+        },
+        {
+          "name": "PARAMETER"
+        },
+        {
+          "name": "PARAM_DEF"
+        },
+        {
+          "name": "PARENT"
+        },
+        {
+          "name": "PARTITION_KEY"
+        },
+        {
+          "name": "PROPERTY_REF"
+        },
+        {
+          "name": "QUERY_CACHE_LAYOUT"
+        },
+        {
+          "name": "ROW_ID"
+        },
+        {
+          "name": "SECONDARY_ROW"
+        },
+        {
+          "name": "SECONDARY_ROWS"
+        },
+        {
+          "name": "SOFT_DELETE"
+        },
+        {
+          "name": "SORT_COMPARATOR"
+        },
+        {
+          "name": "SORT_NATURAL"
+        },
+        {
+          "name": "SOURCE"
+        },
+        {
+          "name": "SQL_DELETE"
+        },
+        {
+          "name": "SQL_DELETES"
+        },
+        {
+          "name": "SQL_DELETE_ALL"
+        },
+        {
+          "name": "SQL_FRAGMENT_ALIAS"
+        },
+        {
+          "name": "SQL_INSERT"
+        },
+        {
+          "name": "SQL_INSERTS"
+        },
+        {
+          "name": "SQL_JOIN_TABLE_RESTRICTION"
+        },
+        {
+          "name": "SQL_ORDER"
+        },
+        {
+          "name": "SQL_RESTRICTION"
+        },
+        {
+          "name": "SQL_SELECT"
+        },
+        {
+          "name": "SQL_UPDATE"
+        },
+        {
+          "name": "SQL_UPDATES"
+        },
+        {
+          "name": "STRUCT"
+        },
+        {
+          "name": "SUBSELECT"
+        },
+        {
+          "name": "SYNCHRONIZE"
+        },
+        {
+          "name": "TARGET_EMBEDDABLE"
+        },
+        {
+          "name": "TEMPORAL"
+        },
+        {
+          "name": "TEMPORAL_EXCLUDED"
+        },
+        {
+          "name": "TEMPORAL_HISTORY_PARTITIONING"
+        },
+        {
+          "name": "TEMPORAL_HISTORY_TABLE"
+        },
+        {
+          "name": "TENANT_ID"
+        },
+        {
+          "name": "TIME_ZONE_COLUMN"
+        },
+        {
+          "name": "TIME_ZONE_STORAGE"
+        },
+        {
+          "name": "TYPE"
+        },
+        {
+          "name": "TYPE_BINDER_TYPE"
+        },
+        {
+          "name": "TYPE_REGISTRATION"
+        },
+        {
+          "name": "TYPE_REGISTRATIONS"
+        },
+        {
+          "name": "UPDATE_TIMESTAMP"
+        },
+        {
+          "name": "UUID_GENERATOR"
+        },
+        {
+          "name": "VALUE_GENERATION_TYPE"
+        },
+        {
+          "name": "VIEW"
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.boot.models.JpaAnnotations",
+      "fields": [
+        {
+          "name": "ACCESS"
+        },
+        {
+          "name": "ASSOCIATION_OVERRIDE"
+        },
+        {
+          "name": "ASSOCIATION_OVERRIDES"
+        },
+        {
+          "name": "ATTRIBUTE_OVERRIDE"
+        },
+        {
+          "name": "ATTRIBUTE_OVERRIDES"
+        },
+        {
+          "name": "BASIC"
+        },
+        {
+          "name": "CACHEABLE"
+        },
+        {
+          "name": "CHECK_CONSTRAINT"
+        },
+        {
+          "name": "COLLECTION_TABLE"
+        },
+        {
+          "name": "COLUMN"
+        },
+        {
+          "name": "COLUMN_RESULT"
+        },
+        {
+          "name": "CONSTRUCTOR_RESULT"
+        },
+        {
+          "name": "CONVERT"
+        },
+        {
+          "name": "CONVERTER"
+        },
+        {
+          "name": "CONVERTS"
+        },
+        {
+          "name": "DISCRIMINATOR_COLUMN"
+        },
+        {
+          "name": "DISCRIMINATOR_VALUE"
+        },
+        {
+          "name": "ELEMENT_COLLECTION"
+        },
+        {
+          "name": "EMBEDDABLE"
+        },
+        {
+          "name": "EMBEDDED"
+        },
+        {
+          "name": "EMBEDDED_ID"
+        },
+        {
+          "name": "ENTITY"
+        },
+        {
+          "name": "ENTITY_LISTENERS"
+        },
+        {
+          "name": "ENTITY_RESULT"
+        },
+        {
+          "name": "ENUMERATED"
+        },
+        {
+          "name": "ENUMERATED_VALUE"
+        },
+        {
+          "name": "EXCLUDE_DEFAULT_LISTENERS"
+        },
+        {
+          "name": "EXCLUDE_SUPERCLASS_LISTENERS"
+        },
+        {
+          "name": "FIELD_RESULT"
+        },
+        {
+          "name": "FOREIGN_KEY"
+        },
+        {
+          "name": "GENERATED_VALUE"
+        },
+        {
+          "name": "ID"
+        },
+        {
+          "name": "ID_CLASS"
+        },
+        {
+          "name": "INDEX"
+        },
+        {
+          "name": "INHERITANCE"
+        },
+        {
+          "name": "JOIN_COLUMN"
+        },
+        {
+          "name": "JOIN_COLUMNS"
+        },
+        {
+          "name": "JOIN_TABLE"
+        },
+        {
+          "name": "LOB"
+        },
+        {
+          "name": "MANY_TO_MANY"
+        },
+        {
+          "name": "MANY_TO_ONE"
+        },
+        {
+          "name": "MAPPED_SUPERCLASS"
+        },
+        {
+          "name": "MAPS_ID"
+        },
+        {
+          "name": "MAP_KEY"
+        },
+        {
+          "name": "MAP_KEY_CLASS"
+        },
+        {
+          "name": "MAP_KEY_COLUMN"
+        },
+        {
+          "name": "MAP_KEY_ENUMERATED"
+        },
+        {
+          "name": "MAP_KEY_JOIN_COLUMN"
+        },
+        {
+          "name": "MAP_KEY_JOIN_COLUMNS"
+        },
+        {
+          "name": "MAP_KEY_TEMPORAL"
+        },
+        {
+          "name": "NAMED_ATTRIBUTE_NODE"
+        },
+        {
+          "name": "NAMED_ENTITY_GRAPH"
+        },
+        {
+          "name": "NAMED_ENTITY_GRAPHS"
+        },
+        {
+          "name": "NAMED_NATIVE_QUERIES"
+        },
+        {
+          "name": "NAMED_NATIVE_QUERY"
+        },
+        {
+          "name": "NAMED_QUERIES"
+        },
+        {
+          "name": "NAMED_QUERY"
+        },
+        {
+          "name": "NAMED_STORED_PROCEDURE_QUERIES"
+        },
+        {
+          "name": "NAMED_STORED_PROCEDURE_QUERY"
+        },
+        {
+          "name": "NAMED_SUBGRAPH"
+        },
+        {
+          "name": "ONE_TO_MANY"
+        },
+        {
+          "name": "ONE_TO_ONE"
+        },
+        {
+          "name": "ORDER_BY"
+        },
+        {
+          "name": "ORDER_COLUMN"
+        },
+        {
+          "name": "POST_LOAD"
+        },
+        {
+          "name": "POST_PERSIST"
+        },
+        {
+          "name": "POST_REMOVE"
+        },
+        {
+          "name": "POST_UPDATE"
+        },
+        {
+          "name": "PRE_PERSIST"
+        },
+        {
+          "name": "PRE_REMOVE"
+        },
+        {
+          "name": "PRE_UPDATE"
+        },
+        {
+          "name": "PRIMARY_KEY_JOIN_COLUMN"
+        },
+        {
+          "name": "PRIMARY_KEY_JOIN_COLUMNS"
+        },
+        {
+          "name": "QUERY_HINT"
+        },
+        {
+          "name": "SECONDARY_TABLE"
+        },
+        {
+          "name": "SECONDARY_TABLES"
+        },
+        {
+          "name": "SEQUENCE_GENERATOR"
+        },
+        {
+          "name": "SEQUENCE_GENERATORS"
+        },
+        {
+          "name": "SQL_RESULT_SET_MAPPING"
+        },
+        {
+          "name": "SQL_RESULT_SET_MAPPINGS"
+        },
+        {
+          "name": "STORED_PROCEDURE_PARAMETER"
+        },
+        {
+          "name": "TABLE"
+        },
+        {
+          "name": "TABLE_GENERATOR"
+        },
+        {
+          "name": "TABLE_GENERATORS"
+        },
+        {
+          "name": "TEMPORAL"
+        },
+        {
+          "name": "TRANSIENT"
+        },
+        {
+          "name": "UNIQUE_CONSTRAINT"
+        },
+        {
+          "name": "VERSION"
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.boot.models.XmlAnnotations",
+      "fields": [
+        {
+          "name": "ABSTRACT"
+        },
+        {
+          "name": "ANY_KEY_TYPE"
+        },
+        {
+          "name": "COLLECTION_CLASSIFICATION"
+        },
+        {
+          "name": "EXTENDS"
+        },
+        {
+          "name": "TARGET"
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.cache.internal.DisabledCaching"
+    },
+    {
+      "type": "org.hibernate.cache.internal.NoCachingRegionFactory"
+    },
+    {
+      "type": "org.hibernate.cache.spi.SecondLevelCacheLogger_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.dialect.DialectLogging_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.dialect.PostgreSQLDialect",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.hibernate.engine.jdbc.dialect.spi.DialectResolutionInfo"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.engine.config.internal.ConfigurationServiceImpl"
+    },
+    {
+      "type": "org.hibernate.engine.extension.internal.ExtensionIntegrationServiceImpl"
+    },
+    {
+      "type": "org.hibernate.engine.internal.SessionMetricsLogger_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.engine.jdbc.JdbcLogging_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.engine.jdbc.batch.JdbcBatchLogging_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.engine.jdbc.batch.internal.BatchBuilderImpl"
+    },
+    {
+      "type": "org.hibernate.engine.jdbc.dialect.internal.DialectFactoryImpl"
+    },
+    {
+      "type": "org.hibernate.engine.jdbc.dialect.internal.DialectResolverSet"
+    },
+    {
+      "type": "org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentImpl"
+    },
+    {
+      "type": "org.hibernate.engine.jdbc.env.internal.LobCreationLogging_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.engine.jdbc.internal.JdbcServicesImpl"
+    },
+    {
+      "type": "org.hibernate.engine.jdbc.spi.SqlStatementLogger"
+    },
+    {
+      "type": "org.hibernate.engine.jndi.internal.JndiServiceImpl"
+    },
+    {
+      "type": "org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform"
+    },
+    {
+      "type": "org.hibernate.event.internal.EntityCopyLogging_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.event.internal.EventListenerLogging_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.event.spi.AutoFlushEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.DeleteEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.DirtyCheckEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.EventType",
+      "fields": [
+        {
+          "name": "AUTO_FLUSH"
+        },
+        {
+          "name": "CLEAR"
+        },
+        {
+          "name": "DELETE"
+        },
+        {
+          "name": "DIRTY_CHECK"
+        },
+        {
+          "name": "EVICT"
+        },
+        {
+          "name": "FLUSH"
+        },
+        {
+          "name": "FLUSH_ENTITY"
+        },
+        {
+          "name": "INIT_COLLECTION"
+        },
+        {
+          "name": "LOAD"
+        },
+        {
+          "name": "LOCK"
+        },
+        {
+          "name": "MERGE"
+        },
+        {
+          "name": "PERSIST"
+        },
+        {
+          "name": "PERSIST_ONFLUSH"
+        },
+        {
+          "name": "POST_COLLECTION_RECREATE"
+        },
+        {
+          "name": "POST_COLLECTION_REMOVE"
+        },
+        {
+          "name": "POST_COLLECTION_UPDATE"
+        },
+        {
+          "name": "POST_COMMIT_DELETE"
+        },
+        {
+          "name": "POST_COMMIT_INSERT"
+        },
+        {
+          "name": "POST_COMMIT_UPDATE"
+        },
+        {
+          "name": "POST_DELETE"
+        },
+        {
+          "name": "POST_INSERT"
+        },
+        {
+          "name": "POST_LOAD"
+        },
+        {
+          "name": "POST_UPDATE"
+        },
+        {
+          "name": "POST_UPSERT"
+        },
+        {
+          "name": "PRE_COLLECTION_RECREATE"
+        },
+        {
+          "name": "PRE_COLLECTION_REMOVE"
+        },
+        {
+          "name": "PRE_COLLECTION_UPDATE"
+        },
+        {
+          "name": "PRE_DELETE"
+        },
+        {
+          "name": "PRE_FLUSH"
+        },
+        {
+          "name": "PRE_INSERT"
+        },
+        {
+          "name": "PRE_LOAD"
+        },
+        {
+          "name": "PRE_UPDATE"
+        },
+        {
+          "name": "PRE_UPSERT"
+        },
+        {
+          "name": "REFRESH"
+        },
+        {
+          "name": "REPLICATE"
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.event.spi.EvictEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.FlushEntityEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.FlushEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.InitializeCollectionEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.LoadEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.LockEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.MergeEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.PersistEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.PostDeleteEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.PostInsertEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.PostLoadEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.PostUpdateEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.PostUpsertEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.PreFlushEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.PreLoadEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.RefreshEventListener[]"
+    },
+    {
+      "type": "org.hibernate.event.spi.ReplicateEventListener[]"
+    },
+    {
+      "type": "org.hibernate.generator.EventType[]"
+    },
+    {
+      "type": "org.hibernate.internal.CoreMessageLogger_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.internal.SessionFactoryLogging_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.internal.SessionFactoryRegistryMessageLogger_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.internal.SessionLogging_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.internal.log.DeprecationLogger_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.internal.log.StatisticsLogger_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.internal.util.cache.InternalCacheFactoryImpl"
+    },
+    {
+      "type": "org.hibernate.metamodel.mapping.MappingModelCreationLogging_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.persister.internal.PersisterFactoryImpl"
+    },
+    {
+      "type": "org.hibernate.query.QueryLogging_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.reactive.context.impl.ContextualDataStorage"
+    },
+    {
+      "type": "org.hibernate.reactive.context.impl.VertxContext"
+    },
+    {
+      "type": "org.hibernate.reactive.engine.jdbc.dialect.internal.ReactiveStandardDialectResolver"
+    },
+    {
+      "type": "org.hibernate.reactive.logging.impl.Log_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.reactive.pool.impl.DefaultSqlClientPool"
+    },
+    {
+      "type": "org.hibernate.reactive.pool.impl.DefaultSqlClientPoolConfiguration"
+    },
+    {
+      "type": "org.hibernate.reactive.provider.impl.ReactiveIntegrator"
+    },
+    {
+      "type": "org.hibernate.reactive.provider.impl.ReactiveTypeContributor"
+    },
+    {
+      "type": "org.hibernate.reactive.provider.service.NativeParametersHandling$PostgreSQLNativeParameterMarkers"
+    },
+    {
+      "type": "org.hibernate.reactive.provider.service.NoJdbcConnectionProvider"
+    },
+    {
+      "type": "org.hibernate.reactive.provider.service.ReactiveMarkerServiceSingleton"
+    },
+    {
+      "type": "org.hibernate.reactive.provider.service.ReactivePersisterClassResolver"
+    },
+    {
+      "type": "org.hibernate.reactive.provider.service.ReactiveSessionFactoryBuilderService"
+    },
+    {
+      "type": "org.hibernate.reactive.provider.service.ReactiveValuesMappingProducerProvider"
+    },
+    {
+      "type": "org.hibernate.reactive.query.sqm.spi.ReactiveNativeQueryInterpreter"
+    },
+    {
+      "type": "org.hibernate.reactive.service.internal.ReactiveSessionFactoryServiceContributor"
+    },
+    {
+      "type": "org.hibernate.reactive.vertx.impl.DefaultVertxInstance"
+    },
+    {
+      "type": "org.hibernate.resource.beans.internal.ManagedBeanRegistryImpl"
+    },
+    {
+      "type": "org.hibernate.resource.jdbc.internal.LogicalConnectionLogging_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.resource.jdbc.internal.ResourceRegistryLogger_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorBuilderImpl"
+    },
+    {
+      "type": "org.hibernate.service.internal.ServiceLogger_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.service.internal.SessionFactoryServiceRegistryFactoryImpl"
+    },
+    {
+      "type": "org.hibernate.sql.exec.SqlExecLogger_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.sql.results.LoadingLogger_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.stat.internal.StatisticsImpl"
+    },
+    {
+      "type": "org.hibernate.temporal.internal.ChangesetCoordinatorImpl"
+    },
+    {
+      "type": "org.hibernate.type.SqlTypes",
+      "fields": [
+        {
+          "name": "ARRAY"
+        },
+        {
+          "name": "BIGINT"
+        },
+        {
+          "name": "BINARY"
+        },
+        {
+          "name": "BIT"
+        },
+        {
+          "name": "BLOB"
+        },
+        {
+          "name": "BOOLEAN"
+        },
+        {
+          "name": "CHAR"
+        },
+        {
+          "name": "CLOB"
+        },
+        {
+          "name": "DATALINK"
+        },
+        {
+          "name": "DATE"
+        },
+        {
+          "name": "DECIMAL"
+        },
+        {
+          "name": "DISTINCT"
+        },
+        {
+          "name": "DOUBLE"
+        },
+        {
+          "name": "DURATION"
+        },
+        {
+          "name": "ENUM"
+        },
+        {
+          "name": "FLOAT"
+        },
+        {
+          "name": "GEOGRAPHY"
+        },
+        {
+          "name": "GEOMETRY"
+        },
+        {
+          "name": "INET"
+        },
+        {
+          "name": "INSTANT"
+        },
+        {
+          "name": "INTEGER"
+        },
+        {
+          "name": "INTERVAL_SECOND"
+        },
+        {
+          "name": "JAVA_OBJECT"
+        },
+        {
+          "name": "JSON"
+        },
+        {
+          "name": "JSON_ARRAY"
+        },
+        {
+          "name": "LOCAL_DATE"
+        },
+        {
+          "name": "LOCAL_DATE_TIME"
+        },
+        {
+          "name": "LOCAL_TIME"
+        },
+        {
+          "name": "LONG32NVARCHAR"
+        },
+        {
+          "name": "LONG32VARBINARY"
+        },
+        {
+          "name": "LONG32VARCHAR"
+        },
+        {
+          "name": "LONGNVARCHAR"
+        },
+        {
+          "name": "LONGVARBINARY"
+        },
+        {
+          "name": "LONGVARCHAR"
+        },
+        {
+          "name": "MATERIALIZED_BLOB"
+        },
+        {
+          "name": "MATERIALIZED_CLOB"
+        },
+        {
+          "name": "MATERIALIZED_NCLOB"
+        },
+        {
+          "name": "NAMED_ENUM"
+        },
+        {
+          "name": "NAMED_ORDINAL_ENUM"
+        },
+        {
+          "name": "NCHAR"
+        },
+        {
+          "name": "NCLOB"
+        },
+        {
+          "name": "NULL"
+        },
+        {
+          "name": "NUMERIC"
+        },
+        {
+          "name": "NVARCHAR"
+        },
+        {
+          "name": "OFFSET_DATE_TIME"
+        },
+        {
+          "name": "OFFSET_TIME"
+        },
+        {
+          "name": "ORDINAL_ENUM"
+        },
+        {
+          "name": "OTHER"
+        },
+        {
+          "name": "POINT"
+        },
+        {
+          "name": "REAL"
+        },
+        {
+          "name": "REF"
+        },
+        {
+          "name": "REF_CURSOR"
+        },
+        {
+          "name": "ROWID"
+        },
+        {
+          "name": "SMALLINT"
+        },
+        {
+          "name": "SPARSE_VECTOR_FLOAT32"
+        },
+        {
+          "name": "SPARSE_VECTOR_FLOAT64"
+        },
+        {
+          "name": "SPARSE_VECTOR_INT8"
+        },
+        {
+          "name": "SQLXML"
+        },
+        {
+          "name": "STRUCT"
+        },
+        {
+          "name": "STRUCT_ARRAY"
+        },
+        {
+          "name": "STRUCT_TABLE"
+        },
+        {
+          "name": "TABLE"
+        },
+        {
+          "name": "TIME"
+        },
+        {
+          "name": "TIMESTAMP"
+        },
+        {
+          "name": "TIMESTAMP_UTC"
+        },
+        {
+          "name": "TIMESTAMP_WITH_TIMEZONE"
+        },
+        {
+          "name": "TIME_UTC"
+        },
+        {
+          "name": "TIME_WITH_TIMEZONE"
+        },
+        {
+          "name": "TINYINT"
+        },
+        {
+          "name": "UUID"
+        },
+        {
+          "name": "VARBINARY"
+        },
+        {
+          "name": "VARCHAR"
+        },
+        {
+          "name": "VECTOR"
+        },
+        {
+          "name": "VECTOR_BINARY"
+        },
+        {
+          "name": "VECTOR_FLOAT16"
+        },
+        {
+          "name": "VECTOR_FLOAT32"
+        },
+        {
+          "name": "VECTOR_FLOAT64"
+        },
+        {
+          "name": "VECTOR_INT8"
+        },
+        {
+          "name": "XML_ARRAY"
+        },
+        {
+          "name": "ZONED_DATE_TIME"
+        }
+      ]
+    },
+    {
+      "type": "org.jboss.logmanager.LogManager"
+    },
+    {
+      "type": "org.osgi.framework.FrameworkUtil"
+    },
+    {
+      "type": "org.postgresql.util.PGobject"
+    },
+    {
+      "type": "sun.management.VMManagementImpl",
+      "jniAccessible": true,
+      "fields": [
+        {
+          "name": "compTimeMonitoringSupport"
+        },
+        {
+          "name": "currentThreadCpuTimeSupport"
+        },
+        {
+          "name": "objectMonitorUsageSupport"
+        },
+        {
+          "name": "otherThreadCpuTimeSupport"
+        },
+        {
+          "name": "remoteDiagnosticCommandsSupport"
+        },
+        {
+          "name": "synchronizerUsageSupport"
+        },
+        {
+          "name": "threadAllocatedMemorySupport"
+        },
+        {
+          "name": "threadContentionMonitoringSupport"
+        }
+      ]
+    },
+    {
+      "type": "sun.net.www.protocol.http.Handler",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.nio.ch.SelectorImpl"
+    },
+    {
+      "type": "sun.security.provider.NativePRNG",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.security.SecureRandomParameters"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.SHA",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.SHA2$SHA224",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.SHA2$SHA256",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.SHA5$SHA384",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.SHA5$SHA512",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.util.resources.cldr.CalendarData"
+    },
+    {
+      "type": "tools.jackson.databind.deser.Deserializers[]"
+    },
+    {
+      "type": "tools.jackson.databind.deser.KeyDeserializers[]"
+    },
+    {
+      "type": "tools.jackson.databind.deser.ValueInstantiators[]"
+    },
+    {
+      "type": "tools.jackson.databind.json.JsonMapper"
+    },
+    {
+      "type": "tools.jackson.databind.ser.Serializers[]"
+    },
+    {
+      "type": "tools.jackson.dataformat.xml.XmlMapper"
+    },
+    {
+      "type": {
+        "lambda": {
+          "declaringClass": "org.hibernate.event.internal.EntityCopyNotAllowedObserver",
+          "interfaces": [
+            "org.hibernate.event.spi.EntityCopyObserverFactory"
+          ]
+        }
+      }
+    }
+  ],
+  "resources": [
+    {
+      "glob": "META-INF/log4j-provider.properties"
+    },
+    {
+      "glob": "META-INF/services/io.smallrye.mutiny.infrastructure.CallbackDecorator"
+    },
+    {
+      "glob": "META-INF/services/io.smallrye.mutiny.infrastructure.ExecutorConfiguration"
+    },
+    {
+      "glob": "META-INF/services/io.smallrye.mutiny.infrastructure.MultiInterceptor"
+    },
+    {
+      "glob": "META-INF/services/io.smallrye.mutiny.infrastructure.UniInterceptor"
+    },
+    {
+      "glob": "META-INF/services/io.vertx.core.spi.VerticleFactory"
+    },
+    {
+      "glob": "META-INF/services/io.vertx.core.spi.VertxServiceProvider"
+    },
+    {
+      "glob": "META-INF/services/io.vertx.sqlclient.spi.Driver"
+    },
+    {
+      "glob": "META-INF/services/java.net.spi.URLStreamHandlerProvider"
+    },
+    {
+      "glob": "META-INF/services/java.nio.channels.spi.SelectorProvider"
+    },
+    {
+      "glob": "META-INF/services/java.time.zone.ZoneRulesProvider"
+    },
+    {
+      "glob": "META-INF/services/javax.xml.stream.XMLEventFactory"
+    },
+    {
+      "glob": "META-INF/services/org.apache.logging.log4j.spi.Provider"
+    },
+    {
+      "glob": "META-INF/services/org.apache.logging.log4j.util.PropertySource"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.boot.model.FunctionContributor"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.boot.model.TypeContributor"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.boot.registry.selector.StrategyRegistrationProvider"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.boot.registry.selector.spi.DialectSelector"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.boot.registry.selector.spi.NamedStrategyContributor"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.boot.spi.AdditionalMappingContributor"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.boot.spi.MetadataBuilderFactory"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.boot.spi.MetadataBuilderInitializer"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.boot.spi.MetadataSourcesContributor"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.boot.spi.SessionFactoryBuilderFactory"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.engine.extension.spi.ExtensionIntegration"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.engine.jdbc.batch.spi.BatchBuilder"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.engine.jdbc.dialect.spi.DialectResolver"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.event.monitor.spi.EventMonitor"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.event.spi.EventEngineContributor"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.integrator.spi.Integrator"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.models.spi.ModelsContextProvider"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.query.criteria.spi.CriteriaBuilderExtension"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.resource.beans.container.spi.BeanContainer"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.service.spi.ServiceContributor"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.service.spi.SessionFactoryServiceContributor"
+    },
+    {
+      "glob": "META-INF/services/org.hibernate.stat.spi.StatisticsFactory"
+    },
+    {
+      "glob": "META-INF/services/org.jboss.logging.LoggerProvider"
+    },
+    {
+      "glob": "META-INF/services/tools.jackson.databind.JacksonModule"
+    },
+    {
+      "glob": "hibernate.properties"
+    },
+    {
+      "glob": "log4j2.StatusLogger.properties"
+    },
+    {
+      "glob": "log4j2.component.properties"
+    },
+    {
+      "glob": "log4j2.simplelog.properties"
+    },
+    {
+      "glob": "log4j2.system.properties"
+    },
+    {
+      "glob": "org/hibernate/hibernate-configuration-3.0.dtd"
+    },
+    {
+      "glob": "org/hibernate/hibernate-mapping-3.0.dtd"
+    },
+    {
+      "glob": "vertx-default-jul-logging.properties"
+    },
+    {
+      "module": "java.base",
+      "glob": "jdk/internal/icu/impl/data/icudt76b/nfkc.nrm"
+    },
+    {
+      "module": "jdk.jfr",
+      "glob": "jdk/jfr/internal/types/metadata.bin"
+    }
+  ]
+}
