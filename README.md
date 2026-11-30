@@ -19,7 +19,7 @@ uses the locally installed ActivityMaster Core, ActivityMaster Client, Geography
 Master, and EntityAssist Reactive snapshots. From the DevelopmentSuite root:
 
 ```sh
-mvn -f ActivityMaster/native-image/pom.xml -Pnative package
+mvn -f ActivityMaster/native-image/pom.xml -Pnative clean package
 ```
 
 If GraalVM Native Image is outside your `PATH`, pass
@@ -36,3 +36,23 @@ ActivityMaster/native-image/target/activitymaster
 Success prints `ActivityMaster Core and Geography PostgreSQL queries passed`.
 The executable covers the two service query paths with programmatic Hibernate
 Reactive bootstrap and a minimal fixture schema.
+
+## Publish and run the snapshot
+
+From a host configured for [guiced.net publishing](https://maven.guiced.net/), run
+the following from the DevelopmentSuite root.
+
+```sh
+mvn-guicednet -f ActivityMaster/native-image/pom.xml -Pnative clean
+```
+
+The native profile attaches a platform-specific JAR to
+`com.activity-master:activity-master-native-image:3.0.0-SNAPSHOT`. For example,
+the Linux x86-64 build uses classifier `native-linux-x86_64`. Extract the JAR
+and keep the companion libraries beside the executable. Run it with the same
+`AM_POSTGRES_*` environment variables as the local build.
+
+```sh
+unzip "$NATIVE_JAR" 'bin/*'
+./bin/activitymaster
+```
