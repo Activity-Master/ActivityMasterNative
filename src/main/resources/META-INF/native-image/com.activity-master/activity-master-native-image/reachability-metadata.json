@@ -296,10 +296,16 @@
       "type": "jakarta.persistence.ColumnResult"
     },
     {
+      "type": "jakarta.persistence.ColumnResult$ColumnResults"
+    },
+    {
       "type": "jakarta.persistence.ColumnResult[]"
     },
     {
       "type": "jakarta.persistence.ConstructorResult"
+    },
+    {
+      "type": "jakarta.persistence.ConstructorResult$ConstructorResults"
     },
     {
       "type": "jakarta.persistence.ConstructorResult[]"
@@ -338,10 +344,16 @@
       "type": "jakarta.persistence.Entity"
     },
     {
+      "type": "jakarta.persistence.EntityListener"
+    },
+    {
       "type": "jakarta.persistence.EntityListeners"
     },
     {
       "type": "jakarta.persistence.EntityResult"
+    },
+    {
+      "type": "jakarta.persistence.EntityResult$EntityResults"
     },
     {
       "type": "jakarta.persistence.EntityResult[]"
@@ -357,6 +369,18 @@
     },
     {
       "type": "jakarta.persistence.ExcludeSuperclassListeners"
+    },
+    {
+      "type": "jakarta.persistence.ExcludedFromVersioning"
+    },
+    {
+      "type": "jakarta.persistence.Fetch"
+    },
+    {
+      "type": "jakarta.persistence.Fetch$Fetches"
+    },
+    {
+      "type": "jakarta.persistence.Fetch[]"
     },
     {
       "type": "jakarta.persistence.FieldResult"
@@ -461,6 +485,15 @@
       "type": "jakarta.persistence.NamedNativeQuery[]"
     },
     {
+      "type": "jakarta.persistence.NamedNativeStatement"
+    },
+    {
+      "type": "jakarta.persistence.NamedNativeStatement[]"
+    },
+    {
+      "type": "jakarta.persistence.NamedNativeStatements"
+    },
+    {
       "type": "jakarta.persistence.NamedQueries"
     },
     {
@@ -468,6 +501,15 @@
     },
     {
       "type": "jakarta.persistence.NamedQuery[]"
+    },
+    {
+      "type": "jakarta.persistence.NamedStatement"
+    },
+    {
+      "type": "jakarta.persistence.NamedStatement[]"
+    },
+    {
+      "type": "jakarta.persistence.NamedStatements"
     },
     {
       "type": "jakarta.persistence.NamedStoredProcedureQueries"
@@ -497,6 +539,12 @@
       "type": "jakarta.persistence.OrderColumn"
     },
     {
+      "type": "jakarta.persistence.PostDelete"
+    },
+    {
+      "type": "jakarta.persistence.PostInsert"
+    },
+    {
       "type": "jakarta.persistence.PostLoad"
     },
     {
@@ -509,6 +557,18 @@
       "type": "jakarta.persistence.PostUpdate"
     },
     {
+      "type": "jakarta.persistence.PostUpsert"
+    },
+    {
+      "type": "jakarta.persistence.PreDelete"
+    },
+    {
+      "type": "jakarta.persistence.PreInsert"
+    },
+    {
+      "type": "jakarta.persistence.PreMerge"
+    },
+    {
       "type": "jakarta.persistence.PrePersist"
     },
     {
@@ -516,6 +576,9 @@
     },
     {
       "type": "jakarta.persistence.PreUpdate"
+    },
+    {
+      "type": "jakarta.persistence.PreUpsert"
     },
     {
       "type": "jakarta.persistence.PrimaryKeyJoinColumn"
@@ -591,6 +654,9 @@
     },
     {
       "type": "jakarta.persistence.Version"
+    },
+    {
+      "type": "jakarta.persistence.spi.Discoverable"
     },
     {
       "type": "jakarta.xml.bind.JAXBContext"
@@ -823,6 +889,18 @@
         {
           "name": "acquireFence",
           "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.lang.reflect.AccessibleObject",
+      "methods": [
+        {
+          "name": "setAccessible",
+          "parameterTypes": [
+            "java.lang.reflect.AccessibleObject[]",
+            "boolean"
+          ]
         }
       ]
     },
@@ -1143,6 +1221,20 @@
       "type": "org.apache.logging.log4j.util.SystemPropertiesPropertySource"
     },
     {
+      "type": "org.hibernate.action.internal.ActionLogging_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.action.queue.internal.support.ActionQueueFactoryService"
+    },
+    {
       "type": "org.hibernate.annotations.Any"
     },
     {
@@ -1182,6 +1274,15 @@
       "type": "org.hibernate.annotations.AttributeBinderType"
     },
     {
+      "type": "org.hibernate.annotations.Audited"
+    },
+    {
+      "type": "org.hibernate.annotations.Audited$Excluded"
+    },
+    {
+      "type": "org.hibernate.annotations.Audited$Table"
+    },
+    {
       "type": "org.hibernate.annotations.Bag"
     },
     {
@@ -1195,6 +1296,18 @@
     },
     {
       "type": "org.hibernate.annotations.CascadeType[]"
+    },
+    {
+      "type": "org.hibernate.annotations.Changelog"
+    },
+    {
+      "type": "org.hibernate.annotations.Changelog$ChangesetId"
+    },
+    {
+      "type": "org.hibernate.annotations.Changelog$ModifiedEntities"
+    },
+    {
+      "type": "org.hibernate.annotations.Changelog$Timestamp"
     },
     {
       "type": "org.hibernate.annotations.Check"
@@ -1291,6 +1404,9 @@
     },
     {
       "type": "org.hibernate.annotations.CurrentTimestamp"
+    },
+    {
+      "type": "org.hibernate.annotations.DefaultListSemantics"
     },
     {
       "type": "org.hibernate.annotations.DialectOverride$Check"
@@ -1524,6 +1640,9 @@
       "type": "org.hibernate.annotations.GeneratedColumn"
     },
     {
+      "type": "org.hibernate.annotations.GeneratorOptimizer"
+    },
+    {
       "type": "org.hibernate.annotations.GenericGenerator"
     },
     {
@@ -1606,6 +1725,9 @@
     },
     {
       "type": "org.hibernate.annotations.MapKeyCompositeType"
+    },
+    {
+      "type": "org.hibernate.annotations.MapKeyFormula"
     },
     {
       "type": "org.hibernate.annotations.MapKeyJavaType"
@@ -1842,6 +1964,28 @@
           "name": "<init>",
           "parameterTypes": [
             "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.boot.beanvalidation.BeanValidationLogger_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.hibernate.boot.beanvalidation.TypeSafeActivator",
+      "methods": [
+        {
+          "name": "activate",
+          "parameterTypes": [
+            "org.hibernate.boot.beanvalidation.ActivationContext"
           ]
         }
       ]
@@ -2453,6 +2597,36 @@
         },
         {
           "name": "VIEW"
+        },
+        {
+          "name": "AUDITED"
+        },
+        {
+          "name": "AUDITED_EXCLUDED"
+        },
+        {
+          "name": "AUDITED_TABLE"
+        },
+        {
+          "name": "CHANGELOG"
+        },
+        {
+          "name": "CHANGELOG_CHANGESET_ID"
+        },
+        {
+          "name": "CHANGELOG_MODIFIED_ENTITIES"
+        },
+        {
+          "name": "CHANGELOG_TIMESTAMP"
+        },
+        {
+          "name": "DEFAULT_LIST_SEMANTICS"
+        },
+        {
+          "name": "MAP_KEY_FORMULA"
+        },
+        {
+          "name": "OPTIMIZER"
         }
       ]
     },
@@ -2722,6 +2896,63 @@
         },
         {
           "name": "VERSION"
+        },
+        {
+          "name": "COLUMN_RESULTS"
+        },
+        {
+          "name": "CONSTRUCTOR_RESULTS"
+        },
+        {
+          "name": "DISCOVERABLE"
+        },
+        {
+          "name": "ENTITY_LISTENER"
+        },
+        {
+          "name": "ENTITY_RESULTS"
+        },
+        {
+          "name": "EXCLUDE_FROM_VERSIONING"
+        },
+        {
+          "name": "FETCH"
+        },
+        {
+          "name": "FETCHES"
+        },
+        {
+          "name": "NAMED_NATIVE_STATEMENT"
+        },
+        {
+          "name": "NAMED_NATIVE_STATEMENTS"
+        },
+        {
+          "name": "NAMED_STATEMENT"
+        },
+        {
+          "name": "NAMED_STATEMENTS"
+        },
+        {
+          "name": "POST_DELETE"
+        },
+        {
+          "name": "POST_INSERT"
+        },
+        {
+          "name": "POST_UPSERT"
+        },
+        {
+          "name": "PRE_DELETE"
+        },
+        {
+          "name": "PRE_INSERT"
+        },
+        {
+          "name": "PRE_MERGE"
+        },
+        {
+          "name": "PRE_UPSERT"
         }
       ]
     },
@@ -2761,6 +2992,9 @@
           ]
         }
       ]
+    },
+    {
+      "type": "org.hibernate.context.spi.MultiTenancy"
     },
     {
       "type": "org.hibernate.dialect.DialectLogging_$logger",
@@ -3098,6 +3332,17 @@
       ]
     },
     {
+      "type": "org.hibernate.internal.log.ConnectionInfoLogger_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
+    },
+    {
       "type": "org.hibernate.internal.log.DeprecationLogger_$logger",
       "methods": [
         {
@@ -3123,7 +3368,7 @@
       "type": "org.hibernate.internal.util.cache.InternalCacheFactoryImpl"
     },
     {
-      "type": "org.hibernate.metamodel.mapping.MappingModelCreationLogging_$logger",
+      "type": "org.hibernate.metamodel.mapping.internal.MappingModelCreationLogging_$logger",
       "methods": [
         {
           "name": "<init>",
@@ -3137,7 +3382,7 @@
       "type": "org.hibernate.persister.internal.PersisterFactoryImpl"
     },
     {
-      "type": "org.hibernate.query.QueryLogging_$logger",
+      "type": "org.hibernate.query.internal.QueryLogging_$logger",
       "methods": [
         {
           "name": "<init>",
@@ -3148,16 +3393,24 @@
       ]
     },
     {
-      "type": "org.hibernate.reactive.context.impl.ContextualDataStorage"
+      "type": "org.hibernate.query.sql.internal.NativeQueryImpl",
+      "fields": [
+        {
+          "name": "parameterOccurrences"
+        }
+      ]
     },
     {
-      "type": "org.hibernate.reactive.context.impl.VertxContext"
+      "type": "org.hibernate.reactive.context.internal.ContextualDataStorage"
+    },
+    {
+      "type": "org.hibernate.reactive.context.internal.VertxContext"
     },
     {
       "type": "org.hibernate.reactive.engine.jdbc.dialect.internal.ReactiveStandardDialectResolver"
     },
     {
-      "type": "org.hibernate.reactive.logging.impl.Log_$logger",
+      "type": "org.hibernate.reactive.logging.internal.Log_$logger",
       "methods": [
         {
           "name": "<init>",
@@ -3168,16 +3421,16 @@
       ]
     },
     {
-      "type": "org.hibernate.reactive.pool.impl.DefaultSqlClientPool"
+      "type": "org.hibernate.reactive.pool.internal.DefaultSqlClientPool"
     },
     {
-      "type": "org.hibernate.reactive.pool.impl.DefaultSqlClientPoolConfiguration"
+      "type": "org.hibernate.reactive.pool.internal.DefaultSqlClientPoolConfiguration"
     },
     {
-      "type": "org.hibernate.reactive.provider.impl.ReactiveIntegrator"
+      "type": "org.hibernate.reactive.provider.internal.ReactiveIntegrator"
     },
     {
-      "type": "org.hibernate.reactive.provider.impl.ReactiveTypeContributor"
+      "type": "org.hibernate.reactive.provider.internal.ReactiveTypeContributor"
     },
     {
       "type": "org.hibernate.reactive.provider.service.NativeParametersHandling$PostgreSQLNativeParameterMarkers"
@@ -3204,7 +3457,7 @@
       "type": "org.hibernate.reactive.service.internal.ReactiveSessionFactoryServiceContributor"
     },
     {
-      "type": "org.hibernate.reactive.vertx.impl.DefaultVertxInstance"
+      "type": "org.hibernate.reactive.vertx.internal.DefaultVertxInstance"
     },
     {
       "type": "org.hibernate.resource.beans.internal.ManagedBeanRegistryImpl"
@@ -3260,7 +3513,7 @@
       ]
     },
     {
-      "type": "org.hibernate.sql.results.LoadingLogger_$logger",
+      "type": "org.hibernate.sql.results.internal.LoadingLogger_$logger",
       "methods": [
         {
           "name": "<init>",
@@ -3275,6 +3528,17 @@
     },
     {
       "type": "org.hibernate.temporal.internal.ChangesetCoordinatorImpl"
+    },
+    {
+      "type": "org.hibernate.tool.schema.internal.SchemaManagementLogging_$logger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "org.jboss.logging.Logger"
+          ]
+        }
+      ]
     },
     {
       "type": "org.hibernate.type.SqlTypes",
@@ -3686,6 +3950,9 @@
       "glob": "META-INF/services/io.vertx.sqlclient.spi.Driver"
     },
     {
+      "glob": "META-INF/services/jakarta.validation.spi.ValidationProvider"
+    },
+    {
       "glob": "META-INF/services/java.net.spi.URLStreamHandlerProvider"
     },
     {
@@ -3779,6 +4046,14 @@
       "glob": "hibernate.properties"
     },
     {
+      "module": "java.base",
+      "glob": "jdk/internal/icu/impl/data/icudt76b/nfkc.nrm"
+    },
+    {
+      "module": "jdk.jfr",
+      "glob": "jdk/jfr/internal/types/metadata.bin"
+    },
+    {
       "glob": "log4j2.StatusLogger.properties"
     },
     {
@@ -3797,15 +4072,10 @@
       "glob": "org/hibernate/hibernate-mapping-3.0.dtd"
     },
     {
+      "glob": "org/hibernate/reactive/provider/internal/minimum-versions.properties"
+    },
+    {
       "glob": "vertx-default-jul-logging.properties"
-    },
-    {
-      "module": "java.base",
-      "glob": "jdk/internal/icu/impl/data/icudt76b/nfkc.nrm"
-    },
-    {
-      "module": "jdk.jfr",
-      "glob": "jdk/jfr/internal/types/metadata.bin"
     }
   ]
 }
