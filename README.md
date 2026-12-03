@@ -34,6 +34,8 @@ ActivityMaster/native-image/target/activitymaster
 ```
 
 Success prints `ActivityMaster Core and Geography PostgreSQL queries passed`.
+Before opening the database, the executable reads its packaged ActivityMaster persistence
+unit with the Guiced streaming parser and checks its transaction entity mapping.
 The executable covers the two service query paths with programmatic Hibernate
 Reactive bootstrap and a minimal fixture schema.
 

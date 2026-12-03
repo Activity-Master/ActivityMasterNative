@@ -3926,6 +3926,9 @@
   ],
   "resources": [
     {
+      "glob": "META-INF/persistence.xml"
+    },
+    {
       "glob": "META-INF/log4j-provider.properties"
     },
     {
