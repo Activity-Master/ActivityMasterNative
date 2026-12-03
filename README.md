@@ -56,3 +56,8 @@ and keep the companion libraries beside the executable. Run it with the same
 unzip "$NATIVE_JAR" 'bin/*'
 ./bin/activitymaster
 ```
+
+The same launch also loads the bundled South African PNG through CountryFlagCatalog,
+checks the missing country code and renders the robots rules and sitemap for a
+local catalog using SEO Master. For these packaged resource and rendering checks
+alone, run `./bin/activitymaster --publishing` from the extracted classifier.

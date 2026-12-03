@@ -15,6 +15,28 @@
     <dependencies>
         <dependency>
             <groupId>com.activity-master</groupId>
+            <artifactId>geo-country-flags</artifactId>
+            <version>${activitymaster.version}</version>
+            <exclusions>
+                <exclusion>
+                    <groupId>*</groupId>
+                    <artifactId>*</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+        <dependency>
+            <groupId>com.activity-master</groupId>
+            <artifactId>seo-master</artifactId>
+            <version>${activitymaster.version}</version>
+            <exclusions>
+                <exclusion>
+                    <groupId>*</groupId>
+                    <artifactId>*</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+        <dependency>
+            <groupId>com.activity-master</groupId>
             <artifactId>activity-master</artifactId>
             <version>${activitymaster.version}</version>
             <exclusions>

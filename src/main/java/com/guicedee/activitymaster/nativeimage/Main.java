@@ -25,6 +25,8 @@ public final class Main {
     private Main() {}
 
     public static void main(String[] args) {
+        PublishingChecks.run();
+        if (args.length == 1 && "--publishing".equals(args[0])) return;
         var registry = new ReactiveServiceRegistryBuilder()
                 .applySetting("jakarta.persistence.jdbc.url", requiredEnvironment("AM_POSTGRES_URL"))
                 .applySetting("jakarta.persistence.jdbc.user", requiredEnvironment("AM_POSTGRES_USER"))
