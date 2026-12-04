@@ -94,3 +94,21 @@ python3 ActivityMaster/native-image/verification/products/run.py translations \
 Use `--help` for the product names and the optional Maven toolchains file.
 Each run creates a fresh directory with the tracing metadata, Linux executable
 and a JSON receipt containing its SHA-256 and fully qualified test method.
+
+### Serial port lifecycle
+
+On Linux the serial check connects Cerial Master to a disposable pseudo-terminal
+and sends one timed client request. The peer acknowledges the bytes, and the
+consumer checks the reply, attempt count, terminal state and port closure. Run
+the following from the DevelopmentSuite checkout with the pinned Cerial,
+Activity Master and Guiced native-image dependencies installed.
+
+```sh
+python3 ActivityMaster/native-image/verification/serial/run.py \
+  --suite . --repository "$HOME/.m2/repository" --jdk "$GRAALVM_HOME" \
+  --output target/product-verification
+```
+
+The JVM and native launches each start with an empty, loopback-only PostgreSQL
+container. The verifier waits for application startup, confirms the database
+schema was installed, and removes each container and its volume.

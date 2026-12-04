@@ -41,7 +41,7 @@ def main():
         maven.extend(["-t", args.toolchains.resolve()])
     if args.offline:
         maven.append("-o")
-    run([*maven, "clean", "test"], project)
+    run([*maven, "clean", "package"], project)
     short, method = selector.split("#")
     report, = (project / "target/surefire-reports").glob(f"TEST-*.{short}.xml")
     result = ET.parse(report).getroot()
