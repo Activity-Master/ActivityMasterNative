@@ -76,3 +76,21 @@ python3 verification/smtp.py ./target/activitymaster
 The fixture checks the envelope, subject and body received by Mailpit and
 removes the container and volume after the check. Pass the extracted
 `./bin/activitymaster` to check the packaged executable.
+
+### Database-backed product checks
+
+From the DevelopmentSuite checkout with its pinned dependencies installed in the
+local Maven repository, run the owner integration test on the JVM and in a
+standalone native executable. The test starts a disposable PostgreSQL container
+and uses the product service to perform and verify the operation. Docker,
+Maven 4, Python 3.11+ and a GraalVM JDK 25 installation are required.
+
+```sh
+python3 ActivityMaster/native-image/verification/products/run.py translations \
+  --suite . --repository "$HOME/.m2/repository" --jdk "$GRAALVM_HOME" \
+  --output target/product-verification
+```
+
+Use `--help` for the product names and the optional Maven toolchains file.
+Each run creates a fresh directory with the tracing metadata, Linux executable
+and a JSON receipt containing its SHA-256 and fully qualified test method.
