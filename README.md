@@ -63,3 +63,16 @@ The same launch also loads the bundled South African PNG through CountryFlagCata
 checks the missing country code and renders the robots rules and sitemap for a
 local catalog using SEO Master. For these packaged resource and rendering checks
 alone, run `./bin/activitymaster --publishing` from the extracted classifier.
+
+The full database smoke also round-trips the Activity Master Client arrangement
+pivot request and response, and checks the dimensions and colour of a PNG
+resized by Image Master. To verify Mail Master separately against disposable
+SMTP, run the following with Docker and Python 3:
+
+```sh
+python3 verification/smtp.py ./target/activitymaster
+```
+
+The fixture checks the envelope, subject and body received by Mailpit and
+removes the container and volume after the check. Pass the extracted
+`./bin/activitymaster` to check the packaged executable.

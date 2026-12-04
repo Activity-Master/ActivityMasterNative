@@ -32,9 +32,14 @@ public final class Main {
 
     private Main() {}
 
-    public static void main(String[] args) throws IOException {
+    public static void main(String[] args) throws IOException, java.util.concurrent.TimeoutException {
+        if (args.length == 2 && "--smtp".equals(args[0])) {
+            MailCheck.send(Integer.parseInt(args[1]));
+            return;
+        }
         PublishingChecks.run();
         if (args.length == 1 && "--publishing".equals(args[0])) return;
+        ProductChecks.run();
         checkPersistenceDescriptor();
         // The standalone fixture owns its Vert.x lifecycle. The Guiced contributor uses
         // the Vert.x singleton started by a full Guiced application.
