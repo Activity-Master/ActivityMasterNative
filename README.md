@@ -92,6 +92,8 @@ python3 ActivityMaster/native-image/verification/products/run.py translations \
 ```
 
 Use `--help` for the product names and the optional Maven toolchains file.
+On a rootless Docker host that publishes test ports on IPv4 loopback, set
+`TESTCONTAINERS_HOST_OVERRIDE=127.0.0.1` to use IPv4 for the native fixture connections.
 Each run creates a fresh directory with the tracing metadata, Linux executable
 and a JSON receipt containing its SHA-256 and fully qualified test method.
 

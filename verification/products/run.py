@@ -117,7 +117,8 @@ def main():
          "-H:ServiceLoaderFeatureExcludeServices=org.hibernate.bytecode.spi.BytecodeProvider",
          "-H:+SharedArenaSupport", f"-H:ConfigurationFileDirectories={trace}", "-H:-UnlockExperimentalVMOptions",
          "-o", binary, *launch], work)
-    run([binary, "-DGUICEDEE_DISCOVERY_MODE=spi", selection], work)
+    network = ["-Djava.net.preferIPv4Stack=true"] if os.environ.get("TESTCONTAINERS_HOST_OVERRIDE") == "127.0.0.1" else []
+    run([binary, *network, "-DGUICEDEE_DISCOVERY_MODE=spi", selection], work)
     with binary.open("rb") as stream:
         digest = hashlib.file_digest(stream, "sha256").hexdigest()
     receipt = {"product": args.product, "method": selection, "jvm": "passed", "native": "passed", "sha256": digest}
