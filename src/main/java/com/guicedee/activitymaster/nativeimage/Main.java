@@ -6,14 +6,22 @@ import com.guicedee.activitymaster.fsdm.encryption.EnterpriseDataKey;
 import com.guicedee.activitymaster.fsdm.encryption.EnterpriseKeyStore;
 import com.guicedee.activitymaster.geography.GeographyService;
 import com.guicedee.activitymaster.geography.services.enumerations.GeographyClassifications;
+import com.guicedee.persistence.implementations.PersistenceDescriptorParser;
 import io.smallrye.mutiny.Uni;
 import org.hibernate.boot.MetadataSources;
+import org.hibernate.boot.registry.BootstrapServiceRegistryBuilder;
+import org.hibernate.boot.registry.classloading.internal.ClassLoaderServiceImpl;
+import org.hibernate.service.spi.ServiceContributor;
+import com.guicedee.persistence.implementations.VertxServiceContributor;
 import org.hibernate.bytecode.internal.none.BytecodeProviderImpl;
 import org.hibernate.bytecode.spi.BytecodeProvider;
 import org.hibernate.reactive.mutiny.Mutiny;
 import org.hibernate.reactive.provider.ReactiveServiceRegistryBuilder;
 
+import java.io.IOException;
 import java.time.Duration;
+import java.util.Collection;
+import java.util.Collections;
 import java.util.List;
 import java.util.UUID;
 import java.util.function.Function;
@@ -24,8 +32,29 @@ public final class Main {
 
     private Main() {}
 
-    public static void main(String[] args) {
-        var registry = new ReactiveServiceRegistryBuilder()
+    public static void main(String[] args) throws IOException, java.util.concurrent.TimeoutException {
+        if (args.length == 2 && "--smtp".equals(args[0])) {
+            MailCheck.send(Integer.parseInt(args[1]));
+            return;
+        }
+        PublishingChecks.run();
+        if (args.length == 1 && "--publishing".equals(args[0])) return;
+        ProductChecks.run();
+        checkPersistenceDescriptor();
+        // The standalone fixture owns its Vert.x lifecycle. The Guiced contributor uses
+        // the Vert.x singleton started by a full Guiced application.
+        var loader = new ClassLoaderServiceImpl() {
+            @Override
+            public <S> Collection<S> loadJavaServices(Class<S> contract) {
+                var services = super.loadJavaServices(contract);
+                if (contract == ServiceContributor.class) {
+                    return services.stream().filter(service -> !(service instanceof VertxServiceContributor)).toList();
+                }
+                return services;
+            }
+        };
+        var bootstrap = new BootstrapServiceRegistryBuilder().applyClassLoaderService(loader).enableAutoClose().build();
+        var registry = new ReactiveServiceRegistryBuilder(bootstrap)
                 .applySetting("jakarta.persistence.jdbc.url", requiredEnvironment("AM_POSTGRES_URL"))
                 .applySetting("jakarta.persistence.jdbc.user", requiredEnvironment("AM_POSTGRES_USER"))
                 .applySetting("jakarta.persistence.jdbc.password", requiredEnvironment("AM_POSTGRES_PASSWORD"))
@@ -44,6 +73,19 @@ public final class Main {
             ReactiveServiceRegistryBuilder.destroy(registry);
         }
         System.out.println("ActivityMaster Core and Geography PostgreSQL queries passed");
+    }
+
+    private static void checkPersistenceDescriptor() throws IOException {
+        var descriptors = Main.class.getClassLoader().getResources("META-INF/persistence.xml");
+        var units = PersistenceDescriptorParser.parse(Collections.list(descriptors), ignored -> {
+            throw new IllegalStateException("Packaged persistence descriptor selected the Hibernate XML fallback");
+        });
+        var unit = units.get("ActivityMaster");
+        if (unit == null || !unit.getManagedClassNames().contains(
+                "com.guicedee.activitymaster.fsdm.transactions.Transaction")) {
+            throw new IllegalStateException("Packaged ActivityMaster transaction mapping is missing");
+        }
+        System.out.println("ActivityMaster persistence descriptor parsed with the streaming parser");
     }
 
     private static void checkCore(Mutiny.SessionFactory factory) {

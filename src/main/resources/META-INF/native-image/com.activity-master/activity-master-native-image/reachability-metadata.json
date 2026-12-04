@@ -1,6 +1,26 @@
 {
   "reflection": [
     {
+      "type": "com.guicedee.activitymaster.fsdm.client.services.rest.arrangements.ArrangementPivotRequest",
+      "allDeclaredFields": true,
+      "allDeclaredConstructors": true
+    },
+    {
+      "type": "com.guicedee.activitymaster.fsdm.client.services.rest.arrangements.ArrangementPivotResponse",
+      "allDeclaredFields": true,
+      "allDeclaredConstructors": true
+    },
+    {
+      "type": "com.guicedee.activitymaster.fsdm.client.services.rest.PivotEntry",
+      "allDeclaredFields": true,
+      "allDeclaredConstructors": true
+    },
+    {
+      "type": "com.guicedee.activitymaster.fsdm.client.services.rest.EntityRef",
+      "allDeclaredFields": true,
+      "allDeclaredConstructors": true
+    },
+    {
       "type": "com.fasterxml.jackson.databind.ObjectMapper"
     },
     {
@@ -3925,6 +3945,9 @@
     }
   ],
   "resources": [
+    {
+      "glob": "META-INF/persistence.xml"
+    },
     {
       "glob": "META-INF/log4j-provider.properties"
     },

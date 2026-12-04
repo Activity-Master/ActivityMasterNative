@@ -34,6 +34,8 @@ ActivityMaster/native-image/target/activitymaster
 ```
 
 Success prints `ActivityMaster Core and Geography PostgreSQL queries passed`.
+Before opening the database, the executable reads its packaged ActivityMaster persistence
+unit with the Guiced streaming parser and checks its transaction entity mapping.
 The executable covers the two service query paths with programmatic Hibernate
 Reactive bootstrap and a minimal fixture schema.
 
@@ -56,3 +58,39 @@ and keep the companion libraries beside the executable. Run it with the same
 unzip "$NATIVE_JAR" 'bin/*'
 ./bin/activitymaster
 ```
+
+The same launch also loads the bundled South African PNG through CountryFlagCatalog,
+checks the missing country code and renders the robots rules and sitemap for a
+local catalog using SEO Master. For these packaged resource and rendering checks
+alone, run `./bin/activitymaster --publishing` from the extracted classifier.
+
+The full database smoke also round-trips the Activity Master Client arrangement
+pivot request and response, and checks the dimensions and colour of a PNG
+resized by Image Master. To verify Mail Master separately against disposable
+SMTP, run the following with Docker and Python 3:
+
+```sh
+python3 verification/smtp.py ./target/activitymaster
+```
+
+The fixture checks the envelope, subject and body received by Mailpit and
+removes the container and volume after the check. Pass the extracted
+`./bin/activitymaster` to check the packaged executable.
+
+### Database-backed product checks
+
+From the DevelopmentSuite checkout with its pinned dependencies installed in the
+local Maven repository, run the owner integration test on the JVM and in a
+standalone native executable. The test starts a disposable PostgreSQL container
+and uses the product service to perform and verify the operation. Docker,
+Maven 4, Python 3.11+ and a GraalVM JDK 25 installation are required.
+
+```sh
+python3 ActivityMaster/native-image/verification/products/run.py translations \
+  --suite . --repository "$HOME/.m2/repository" --jdk "$GRAALVM_HOME" \
+  --output target/product-verification
+```
+
+Use `--help` for the product names and the optional Maven toolchains file.
+Each run creates a fresh directory with the tracing metadata, Linux executable
+and a JSON receipt containing its SHA-256 and fully qualified test method.
