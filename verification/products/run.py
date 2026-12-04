@@ -9,6 +9,7 @@ import re
 import subprocess
 import tempfile
 import xml.etree.ElementTree as ET
+from zipfile import ZipFile
 
 HERE = Path(__file__).resolve().parent
 CASES = dict(line.split() for line in (HERE / "cases").read_text().splitlines())
@@ -37,6 +38,9 @@ def main():
     print(f"Verification directory {work}", flush=True)
     selector = CASES[args.product]
     maven = ["mvn", "-B", "-ntp", f"-Dmaven.repo.local={local}", f"-Dtest={selector}"]
+    # Maven 4 shares the suite's reactor output between invocations by default.
+    # An isolated output keeps another product's clean build from removing dependencies.
+    maven.append(f"-Dmaven.reactor.outputRepository={work / 'reactor'}")
     if args.toolchains:
         maven.extend(["-t", args.toolchains.resolve()])
     if args.offline:
@@ -79,9 +83,22 @@ def main():
     # The entity modules have no module annotations. Packing module-info.class as a classpath
     # resource makes the JDK try to define a synthetic class for the descriptor at runtime.
     resources = [entry for entry in data["resources"] if entry.get("glob") != "module-info.class"]
-    for resource in ("META-INF/persistence.xml", "ehcache.xml"):
-        entry = {"module": module, "glob": resource}
-        if (project / "target/test-classes" / resource).exists() and entry not in resources:
+    # Surefire can load the database fixture from a dependency's classified test JAR.
+    # A classpath glob does not register resources owned by a named JPMS module.
+    fixture_files = ("META-INF/persistence.xml", "ehcache.xml")
+    fixture_resources = [(module, name) for name in fixture_files
+                         if (project / "target/test-classes" / name).is_file()]
+    for artifact in module_path:
+        if artifact.name.endswith("-tests.jar"):
+            with ZipFile(artifact) as jar:
+                names = set(fixture_files).intersection(jar.namelist())
+            if names:
+                description = subprocess.check_output([jdk / "jar", "--describe-module", "--file", artifact], text=True)
+                owner = description.split()[0].split("@", 1)[0]
+                fixture_resources.extend((owner, name) for name in sorted(names))
+    for owner, name in fixture_resources:
+        entry = {"module": owner, "glob": name}
+        if entry not in resources:
             resources.append(entry)
     data["resources"] = resources
     metadata.write_text(json.dumps(data, indent=2) + "\n")

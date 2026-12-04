@@ -112,3 +112,36 @@ python3 ActivityMaster/native-image/verification/serial/run.py \
 The JVM and native launches each start with an empty, loopback-only PostgreSQL
 container. The verifier waits for application startup, confirms the database
 schema was installed, and removes each container and its volume.
+
+### Service coverage on Linux x86-64
+
+The packaged executable, serial verifier and per-product tests have different
+entry points. The per-product tests launch the named modules and their owner
+fixtures in separate processes so each can install its own database schema.
+The table identifies the product entry points exercised by each verifier. The
+module descriptors in the pinned suite contain the complete provider lists.
+
+| Suite component | Registration or role | Verification |
+| --- | --- | --- |
+| parent, bom | Maven parent and dependency management | Build the consuming Client, Core and Geography artifacts using the pinned Maven model. |
+| core | ActivityMasterDBModule, ResourceItemBinder | Packaged application parses the persistence descriptor and queries PostgreSQL through EntityAssist. The serial verifier also checks schema installation into an empty database. |
+| client | ActivityMasterClientDiscovery and shared DTOs | Packaged application round-trips the arrangement pivot request and response. |
+| geography | GeographyBinder | Packaged application executes the geography query in PostgreSQL. |
+| geography-country-flags | CountryFlagProvider | Packaged application loads the ZA image and checks a missing country code. |
+| seo | SeoModule | Packaged application renders robots rules and a sitemap. |
+| images | ImageServiceBinder | Packaged application resizes a PNG and checks decoded dimensions and pixels. |
+| mail | MailMasterBinder | SMTP verifier checks the envelope and message received at Mailpit. |
+| cerial, cerial-client | CerialMasterModule and the client request/response API | Serial verifier sends and acknowledges a timed request across a pseudo-terminal and checks port closure. |
+| translations | TranslationMasterModule and TranslationMasterInstall | Product test stores and reads an exact locale, checks a related locale miss, then updates and deletes the translation. |
+| conversations | ConversationModule | Product test verifies stored messages and membership access. |
+| documents | DocumentModule | Product test verifies stored payload bytes, categories and labels. |
+| forums | ForumModule | Product test verifies subscriber changes and post visibility. |
+| notifications | NotificationModule | Product test verifies recipient and nonrecipient views. |
+| marketplace-master | MarketplaceModule | Product test verifies the reviewed listing, pending order and grants. |
+| wallet | WalletModule | Product test verifies atomic deposits, transfers, withdrawals and retries. |
+| payments | PaymentModule | Product test verifies payment state, wallet changes and duplicate confirmation. |
+| profiles | ProfileServiceBinder | Product test saves and reads a comprehensive profile. |
+| user-sessions | SessionMasterBinder and SessionMasterInstall | Product test creates and resolves a visitor session, expires it and reads back the committed expiry. |
+
+The compatibility matrix excludes RealtorMaster, Task Master, ToDoMaster and
+FileMaster. The website is a separate downstream consumer.
