@@ -147,3 +147,7 @@ module descriptors in the pinned suite contain the complete provider lists.
 
 The compatibility matrix excludes RealtorMaster, Task Master, ToDoMaster and
 FileMaster. The website is a separate downstream consumer.
+
+The encryption-key smoke uses a stateless transaction with rollback, matching
+the Core key-store contract. Maven verify passed on JDK 25. Native image
+compilation and execution are separate checks.

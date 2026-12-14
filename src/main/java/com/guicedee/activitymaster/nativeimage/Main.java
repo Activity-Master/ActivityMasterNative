@@ -91,7 +91,7 @@ public final class Main {
     private static void checkCore(Mutiny.SessionFactory factory) {
         var store = new EnterpriseKeyStore();
         var fixture = new EnterpriseDataKey("smoke-key", ENTERPRISE_ID, "fixture", "fixture", true);
-        var rows = factory.withTransaction((session, transaction) -> {
+        var rows = factory.withStatelessTransaction((session, transaction) -> {
                     transaction.markForRollback();
                     return session.createNativeQuery("create schema security")
                             .executeUpdate()
