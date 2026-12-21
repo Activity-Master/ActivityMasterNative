@@ -81,7 +81,7 @@ def main():
     spec = importlib.util.spec_from_file_location("example_build", suite / "GuicedEE/examples/tools/native-image/build.py")
     examples = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(examples)
-    hosted = repo / "com/guicedee/native-image/2.8.0-SNAPSHOT/native-image-2.8.0-SNAPSHOT.jar"
+    hosted = repo / "com/guicedee/native-image/2.8.0/native-image-2.8.0.jar"
     # Consumers can optionally declare the hosted feature themselves.
     if hosted not in dependencies:
         cp += os.pathsep + str(hosted)
