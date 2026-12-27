@@ -58,7 +58,7 @@ def main():
     junit_version = api.name.removeprefix("junit-jupiter-api-").removesuffix(".jar")
     module_path.extend([
         local / f"org/junit/jupiter/junit-jupiter-engine/{junit_version}/junit-jupiter-engine-{junit_version}.jar",
-        local / "com/guicedee/native-image/2.8.0/native-image-2.8.0.jar",
+        local / "com/guicedee/native-image/2.9.0-SNAPSHOT/native-image-2.9.0-SNAPSHOT.jar",
     ])
     module_path = list(dict.fromkeys(module_path))
     for entry in module_path:
